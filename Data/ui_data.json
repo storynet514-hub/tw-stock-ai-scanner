@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-11-30T15:45:27.126880+00:00",
+  "generated_at": "2026-11-30T21:01:22.896823+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -7615,13 +7615,13 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 15.48,
+        "ma20": 15.5,
         "weekly_ma20": null,
-        "rsi": 53.02,
+        "rsi": 54.13,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 2000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -11981,9 +11981,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 27.28,
+        "ma20": 27.35,
         "weekly_ma20": null,
-        "rsi": 52.83,
+        "rsi": 54.11,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -20768,17 +20768,17 @@
       "industry": "未分類",
       "price": 9.73,
       "change": null,
-      "change_pct": 0.1,
+      "change_pct": -0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 9.65,
+        "ma20": 9.72,
         "weekly_ma20": null,
-        "rsi": 63.84,
+        "rsi": 62.13,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 1000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -55818,12 +55818,12 @@
       "price": 36.3,
       "change": null,
       "change_pct": 8.36,
-      "strength": "中性",
+      "strength": "強勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 35.62,
+        "ma20": 35.52,
         "weekly_ma20": null,
-        "rsi": 52.34,
+        "rsi": 53.11,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -76828,9 +76828,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 14.23,
+        "ma20": 14.28,
         "weekly_ma20": null,
-        "rsi": 47.16,
+        "rsi": 45.88,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -79129,9 +79129,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 24.62,
+        "ma20": 24.86,
         "weekly_ma20": null,
-        "rsi": 46.63,
+        "rsi": 45.05,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -120901,9 +120901,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 68.01,
+        "ma20": 67.03,
         "weekly_ma20": null,
-        "rsi": 45.95,
+        "rsi": 47.26,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
