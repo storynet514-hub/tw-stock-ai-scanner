@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-01T20:28:04.529092+00:00",
+  "generated_at": "2026-12-01T22:34:36.829199+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -9,9 +9,9 @@
     "latest_trading_date": "2026-12-01",
     "index": {
       "name": "發行量加權股價指數",
-      "value": 41119.55,
-      "change": 1811.47,
-      "change_pct": 4.61
+      "value": 41540.04,
+      "change": 420.49,
+      "change_pct": 1.02
     },
     "sentiment": {
       "level": "震盪",
@@ -25,9 +25,9 @@
     "holdings": false,
     "index": {
       "name": "發行量加權股價指數",
-      "value": 41119.55,
-      "change": 1811.47,
-      "change_pct": 4.61
+      "value": 41540.04,
+      "change": 420.49,
+      "change_pct": 1.02
     },
     "sentiment": {
       "level": "震盪",
@@ -40,9 +40,9 @@
     "latest_trading_date": "2026-12-01",
     "market_index": {
       "name": "發行量加權股價指數",
-      "value": 41119.55,
-      "change": 1811.47,
-      "change_pct": 4.61
+      "value": 41540.04,
+      "change": 420.49,
+      "change_pct": 1.02
     },
     "capital_inflow_industries": [
       {
