@@ -1,7 +1,7 @@
 {
   "schema_version": "weekly-ma20-scan-v1.0",
   "scan_date": "2026-12-02",
-  "generated_at": "2026-12-02T08:02:40.605790+00:00",
+  "generated_at": "2026-12-02T23:21:41.527431+00:00",
   "market_scope": [
     "TWSE",
     "TPEX"
@@ -11,10 +11,10 @@
   "partial_week_policy": "Monday-Thursday current week excluded; Friday current week included",
   "price_source": "Data/prices/manifest.json",
   "universe_count": 1957,
-  "passed_count": 236,
+  "passed_count": 238,
   "excluded_counts": {
-    "below_or_equal_weekly_ma20": 1668,
-    "not_traded_on_scan_date": 30,
+    "below_or_equal_weekly_ma20": 1671,
+    "not_traded_on_scan_date": 25,
     "insufficient_weekly_history": 23
   },
   "candidates": [
@@ -787,6 +787,18 @@
       "last_completed_week_date": "2026-11-27"
     },
     {
+      "symbol": "6212",
+      "name": "LI MING",
+      "market": "TPEX",
+      "close_date": "2026-12-02",
+      "close": 37.45,
+      "weekly_ma20": 32.14,
+      "distance_pct": 16.52,
+      "weekly_bars": 20,
+      "ma_start_date": "2026-07-17",
+      "last_completed_week_date": "2026-11-27"
+    },
+    {
       "symbol": "2221",
       "name": "DAJA YHMCO",
       "market": "TPEX",
@@ -1418,6 +1430,18 @@
       "close": 31.8,
       "weekly_ma20": 29.9225,
       "distance_pct": 6.27,
+      "weekly_bars": 20,
+      "ma_start_date": "2026-07-17",
+      "last_completed_week_date": "2026-11-27"
+    },
+    {
+      "symbol": "6210",
+      "name": "KINTECH",
+      "market": "TPEX",
+      "close_date": "2026-12-02",
+      "close": 19.3,
+      "weekly_ma20": 18.1775,
+      "distance_pct": 6.18,
       "weekly_bars": 20,
       "ma_start_date": "2026-07-17",
       "last_completed_week_date": "2026-11-27"
