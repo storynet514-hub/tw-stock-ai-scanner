@@ -1,6 +1,6 @@
 {
   "schema_version": "V3.4",
-  "generated_at": "2026-12-01 22:34:00",
+  "generated_at": "2026-12-02 04:05:27",
   "source": {
     "universe": "Data/universe.json",
     "prices": "Data/prices/",
@@ -136,8 +136,8 @@
     "price_missing": 1,
     "universe_price_matched": 2327,
     "complete": 2297,
-    "partial": 27,
-    "insufficient": 4,
+    "partial": 30,
+    "insufficient": 1,
     "short_term_candidates": 2,
     "dca_buy": 1614,
     "dca_observe": 475,
@@ -161,8 +161,8 @@
       "buy_now": 0,
       "wait_pullback": 0,
       "observe": 2,
-      "not_qualified": 2322,
-      "insufficient": 4
+      "not_qualified": 2325,
+      "insufficient": 1
     },
     "entry_buy_now": 0,
     "entry_wait_pullback": 0,
@@ -58070,16 +58070,37 @@
       "symbol": "009834",
       "name": "BLACKROCK ISHARES WORLD GOLD ETF",
       "market": "TWSE",
-      "status": "insufficient",
-      "history_count": 1,
-      "latest_date": null,
-      "metrics": {},
+      "status": "partial",
+      "latest_date": "2026-12-02",
+      "history_count": 2,
+      "metrics": {
+        "price": 14.8,
+        "ma5": null,
+        "ma20": null,
+        "ma60": null,
+        "price_above_ma20": false,
+        "ma20_up": false,
+        "price_above_ma20_and_ma20_up": false,
+        "ma20_ratio": null,
+        "bias20_pct": null,
+        "change1_pct": -0.8,
+        "change5_pct": null,
+        "change20_pct": null,
+        "high60": 14.92,
+        "low60": 14.8,
+        "position60_pct": 0.0,
+        "low60_ratio": 1.0,
+        "volume": 2395993.0,
+        "volume5_previous_avg": null,
+        "volume_ratio_vs_previous_5": null,
+        "volume_signal": "資料不足"
+      },
       "short_term": {
         "qualified": false,
         "score": 0,
         "core_score": 0,
         "core_total": 5,
-        "core_pass_ratio": 0,
+        "core_pass_ratio": 0.0,
         "conditions": {
           "macd_golden_cross": false,
           "kd_golden_cross": false,
@@ -58087,9 +58108,24 @@
           "volume_ratio_gt_1_5": false,
           "price_above_ma20_and_ma20_up": false
         },
-        "technical_strength": "資料不足",
-        "operation": "資料不足",
-        "direction": "資料不足",
+        "technical_strength": "偏弱",
+        "operation": "觀察",
+        "direction": "中性",
+        "rsi": null,
+        "macd": {
+          "macd": null,
+          "signal": null,
+          "histogram": null,
+          "golden_cross": false,
+          "status": "insufficient"
+        },
+        "kd": {
+          "k": null,
+          "d": null,
+          "golden_cross": false,
+          "status": "insufficient"
+        },
+        "volume_ratio": null,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -58117,9 +58153,46 @@
           ]
         },
         "chip_is_core_condition": false,
-        "ten_day_chip_used": true
+        "ten_day_chip_used": true,
+        "history_requirement": {
+          "minimum": 60,
+          "actual": 2,
+          "passed": false
+        },
+        "qualification_blocked": true,
+        "qualification_block_reason": "歷史資料不足 60 個交易日"
       },
-      "dca": {},
+      "dca": {
+        "action": "資料不足",
+        "level": 0,
+        "ma20_ratio": null,
+        "low60_ratio": 1.0,
+        "bias20_pct": null,
+        "position60_pct": 0.0,
+        "change1_pct": -0.8,
+        "change5_pct": null,
+        "change20_pct": null,
+        "volume_ratio": null,
+        "volume_signal": "資料不足",
+        "chip_direction": "資料不足",
+        "medium_chip_direction": "資料不足",
+        "chip_adjustment": "neutral",
+        "rebalance_signal": "normal",
+        "extreme_discount": false,
+        "loss_warning": {
+          "available": false,
+          "cost": null,
+          "loss_pct": null,
+          "warning": false,
+          "message": "無持倉成本資料"
+        },
+        "risk_flags": [],
+        "main_force_1d": null,
+        "main_force_5d": null,
+        "main_force_10d": null,
+        "main_force_20d": null,
+        "ten_day_used": true
+      },
       "chip": {
         "institutional_1d": null,
         "institutional_5d": null,
@@ -58148,11 +58221,11 @@
       },
       "entry_timing": {
         "schema": "ENTRY-TIMING-2.0",
-        "status": "insufficient",
+        "status": "not_qualified",
         "current": {
           "status": "observe",
           "preferred": "observe",
-          "message": "價格歷史不足"
+          "message": "目前未達強勢股條件"
         },
         "backtest": null
       }
@@ -58161,16 +58234,37 @@
       "symbol": "009835",
       "name": "BLACKROCK ISHARES WORLD MINING ETF",
       "market": "TWSE",
-      "status": "insufficient",
-      "history_count": 1,
-      "latest_date": null,
-      "metrics": {},
+      "status": "partial",
+      "latest_date": "2026-12-02",
+      "history_count": 2,
+      "metrics": {
+        "price": 15.12,
+        "ma5": null,
+        "ma20": null,
+        "ma60": null,
+        "price_above_ma20": false,
+        "ma20_up": false,
+        "price_above_ma20_and_ma20_up": false,
+        "ma20_ratio": null,
+        "bias20_pct": null,
+        "change1_pct": 0.93,
+        "change5_pct": null,
+        "change20_pct": null,
+        "high60": 15.12,
+        "low60": 14.98,
+        "position60_pct": 100.0,
+        "low60_ratio": 1.0093,
+        "volume": 2041960.0,
+        "volume5_previous_avg": null,
+        "volume_ratio_vs_previous_5": null,
+        "volume_signal": "資料不足"
+      },
       "short_term": {
         "qualified": false,
         "score": 0,
         "core_score": 0,
         "core_total": 5,
-        "core_pass_ratio": 0,
+        "core_pass_ratio": 0.0,
         "conditions": {
           "macd_golden_cross": false,
           "kd_golden_cross": false,
@@ -58178,9 +58272,24 @@
           "volume_ratio_gt_1_5": false,
           "price_above_ma20_and_ma20_up": false
         },
-        "technical_strength": "資料不足",
-        "operation": "資料不足",
-        "direction": "資料不足",
+        "technical_strength": "偏弱",
+        "operation": "觀察",
+        "direction": "中性",
+        "rsi": null,
+        "macd": {
+          "macd": null,
+          "signal": null,
+          "histogram": null,
+          "golden_cross": false,
+          "status": "insufficient"
+        },
+        "kd": {
+          "k": null,
+          "d": null,
+          "golden_cross": false,
+          "status": "insufficient"
+        },
+        "volume_ratio": null,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -58208,9 +58317,48 @@
           ]
         },
         "chip_is_core_condition": false,
-        "ten_day_chip_used": true
+        "ten_day_chip_used": true,
+        "history_requirement": {
+          "minimum": 60,
+          "actual": 2,
+          "passed": false
+        },
+        "qualification_blocked": true,
+        "qualification_block_reason": "歷史資料不足 60 個交易日"
       },
-      "dca": {},
+      "dca": {
+        "action": "資料不足",
+        "level": 0,
+        "ma20_ratio": null,
+        "low60_ratio": 1.0093,
+        "bias20_pct": null,
+        "position60_pct": 100.0,
+        "change1_pct": 0.93,
+        "change5_pct": null,
+        "change20_pct": null,
+        "volume_ratio": null,
+        "volume_signal": "資料不足",
+        "chip_direction": "資料不足",
+        "medium_chip_direction": "資料不足",
+        "chip_adjustment": "neutral",
+        "rebalance_signal": "高檔",
+        "extreme_discount": false,
+        "loss_warning": {
+          "available": false,
+          "cost": null,
+          "loss_pct": null,
+          "warning": false,
+          "message": "無持倉成本資料"
+        },
+        "risk_flags": [
+          "60日高檔"
+        ],
+        "main_force_1d": null,
+        "main_force_5d": null,
+        "main_force_10d": null,
+        "main_force_20d": null,
+        "ten_day_used": true
+      },
       "chip": {
         "institutional_1d": null,
         "institutional_5d": null,
@@ -58239,11 +58387,11 @@
       },
       "entry_timing": {
         "schema": "ENTRY-TIMING-2.0",
-        "status": "insufficient",
+        "status": "not_qualified",
         "current": {
           "status": "observe",
           "preferred": "observe",
-          "message": "價格歷史不足"
+          "message": "目前未達強勢股條件"
         },
         "backtest": null
       }
@@ -208569,28 +208717,28 @@
       "name": "CIHC",
       "market": "TPEX",
       "status": "complete",
-      "latest_date": "2026-12-01",
-      "history_count": 60,
+      "latest_date": "2026-12-02",
+      "history_count": 61,
       "metrics": {
-        "price": 43.25,
-        "ma5": 40.84,
-        "ma20": 43.24,
-        "ma60": 56.1,
-        "price_above_ma20": true,
+        "price": 42.75,
+        "ma5": 41.59,
+        "ma20": 42.92,
+        "ma60": 55.51,
+        "price_above_ma20": false,
         "ma20_up": false,
         "price_above_ma20_and_ma20_up": false,
-        "ma20_ratio": 1.0002,
-        "bias20_pct": 0.02,
-        "change1_pct": 2.98,
-        "change5_pct": 5.62,
-        "change20_pct": -11.46,
-        "high60": 78.3,
+        "ma20_ratio": 0.9962,
+        "bias20_pct": -0.38,
+        "change1_pct": -1.16,
+        "change5_pct": 9.62,
+        "change20_pct": -13.2,
+        "high60": 75.5,
         "low60": 36.25,
-        "position60_pct": 16.65,
-        "low60_ratio": 1.1931,
-        "volume": 1284000.0,
-        "volume5_previous_avg": 1314800.0,
-        "volume_ratio_vs_previous_5": 0.9766,
+        "position60_pct": 16.56,
+        "low60_ratio": 1.1793,
+        "volume": 956954.0,
+        "volume5_previous_avg": 1366200.0,
+        "volume_ratio_vs_previous_5": 0.7004,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -208609,21 +208757,21 @@
         "technical_strength": "偏弱",
         "operation": "觀察",
         "direction": "中性",
-        "rsi": 42.21,
+        "rsi": 41.19,
         "macd": {
-          "macd": -3.8639,
-          "signal": -4.5616,
-          "histogram": 0.6976,
+          "macd": -3.5117,
+          "signal": -4.3516,
+          "histogram": 0.8399,
           "golden_cross": false,
           "status": "complete"
         },
         "kd": {
-          "k": 65.29,
-          "d": 46.79,
+          "k": 71.13,
+          "d": 54.91,
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.9766,
+        "volume_ratio": 0.7004,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -208654,7 +208802,7 @@
         "ten_day_chip_used": true,
         "history_requirement": {
           "minimum": 60,
-          "actual": 60,
+          "actual": 61,
           "passed": true
         },
         "qualification_blocked": false,
@@ -208663,14 +208811,14 @@
       "dca": {
         "action": "正常買進",
         "level": 2,
-        "ma20_ratio": 1.0002,
-        "low60_ratio": 1.1931,
-        "bias20_pct": 0.02,
-        "position60_pct": 16.65,
-        "change1_pct": 2.98,
-        "change5_pct": 5.62,
-        "change20_pct": -11.46,
-        "volume_ratio": 0.9766,
+        "ma20_ratio": 0.9962,
+        "low60_ratio": 1.1793,
+        "bias20_pct": -0.38,
+        "position60_pct": 16.56,
+        "change1_pct": -1.16,
+        "change5_pct": 9.62,
+        "change20_pct": -13.2,
+        "volume_ratio": 0.7004,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -351269,11 +351417,11 @@
       "name": "HYEC",
       "market": "TPEX",
       "status": "partial",
-      "latest_date": "2026-12-01",
-      "history_count": 4,
+      "latest_date": "2026-12-02",
+      "history_count": 5,
       "metrics": {
-        "price": 182.5,
-        "ma5": null,
+        "price": 181.0,
+        "ma5": 182.1,
         "ma20": null,
         "ma60": null,
         "price_above_ma20": false,
@@ -351281,14 +351429,14 @@
         "price_above_ma20_and_ma20_up": false,
         "ma20_ratio": null,
         "bias20_pct": null,
-        "change1_pct": -1.08,
+        "change1_pct": -0.82,
         "change5_pct": null,
         "change20_pct": null,
         "high60": 184.5,
         "low60": 180.5,
-        "position60_pct": 50.0,
-        "low60_ratio": 1.0111,
-        "volume": 71000.0,
+        "position60_pct": 12.5,
+        "low60_ratio": 1.0028,
+        "volume": 50402.0,
         "volume5_previous_avg": null,
         "volume_ratio_vs_previous_5": null,
         "volume_signal": "資料不足"
@@ -351354,7 +351502,7 @@
         "ten_day_chip_used": true,
         "history_requirement": {
           "minimum": 60,
-          "actual": 4,
+          "actual": 5,
           "passed": false
         },
         "qualification_blocked": true,
@@ -351364,10 +351512,10 @@
         "action": "資料不足",
         "level": 0,
         "ma20_ratio": null,
-        "low60_ratio": 1.0111,
+        "low60_ratio": 1.0028,
         "bias20_pct": null,
-        "position60_pct": 50.0,
-        "change1_pct": -1.08,
+        "position60_pct": 12.5,
+        "change1_pct": -0.82,
         "change5_pct": null,
         "change20_pct": null,
         "volume_ratio": null,
@@ -351375,7 +351523,7 @@
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
         "chip_adjustment": "neutral",
-        "rebalance_signal": "高檔",
+        "rebalance_signal": "normal",
         "extreme_discount": false,
         "loss_warning": {
           "available": false,
@@ -351384,9 +351532,7 @@
           "warning": false,
           "message": "無持倉成本資料"
         },
-        "risk_flags": [
-          "60日高檔"
-        ],
+        "risk_flags": [],
         "main_force_1d": null,
         "main_force_5d": null,
         "main_force_10d": null,
@@ -351434,16 +351580,37 @@
       "symbol": "7889",
       "name": "TSA",
       "market": "TPEX",
-      "status": "insufficient",
-      "history_count": 1,
-      "latest_date": null,
-      "metrics": {},
+      "status": "partial",
+      "latest_date": "2026-12-02",
+      "history_count": 2,
+      "metrics": {
+        "price": 45.7,
+        "ma5": null,
+        "ma20": null,
+        "ma60": null,
+        "price_above_ma20": false,
+        "ma20_up": false,
+        "price_above_ma20_and_ma20_up": false,
+        "ma20_ratio": null,
+        "bias20_pct": null,
+        "change1_pct": -2.14,
+        "change5_pct": null,
+        "change20_pct": null,
+        "high60": 46.7,
+        "low60": 45.7,
+        "position60_pct": 0.0,
+        "low60_ratio": 1.0,
+        "volume": 35716.0,
+        "volume5_previous_avg": null,
+        "volume_ratio_vs_previous_5": null,
+        "volume_signal": "資料不足"
+      },
       "short_term": {
         "qualified": false,
         "score": 0,
         "core_score": 0,
         "core_total": 5,
-        "core_pass_ratio": 0,
+        "core_pass_ratio": 0.0,
         "conditions": {
           "macd_golden_cross": false,
           "kd_golden_cross": false,
@@ -351451,9 +351618,24 @@
           "volume_ratio_gt_1_5": false,
           "price_above_ma20_and_ma20_up": false
         },
-        "technical_strength": "資料不足",
-        "operation": "資料不足",
-        "direction": "資料不足",
+        "technical_strength": "偏弱",
+        "operation": "觀察",
+        "direction": "中性",
+        "rsi": null,
+        "macd": {
+          "macd": null,
+          "signal": null,
+          "histogram": null,
+          "golden_cross": false,
+          "status": "insufficient"
+        },
+        "kd": {
+          "k": null,
+          "d": null,
+          "golden_cross": false,
+          "status": "insufficient"
+        },
+        "volume_ratio": null,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -351481,9 +351663,46 @@
           ]
         },
         "chip_is_core_condition": false,
-        "ten_day_chip_used": true
+        "ten_day_chip_used": true,
+        "history_requirement": {
+          "minimum": 60,
+          "actual": 2,
+          "passed": false
+        },
+        "qualification_blocked": true,
+        "qualification_block_reason": "歷史資料不足 60 個交易日"
       },
-      "dca": {},
+      "dca": {
+        "action": "資料不足",
+        "level": 0,
+        "ma20_ratio": null,
+        "low60_ratio": 1.0,
+        "bias20_pct": null,
+        "position60_pct": 0.0,
+        "change1_pct": -2.14,
+        "change5_pct": null,
+        "change20_pct": null,
+        "volume_ratio": null,
+        "volume_signal": "資料不足",
+        "chip_direction": "資料不足",
+        "medium_chip_direction": "資料不足",
+        "chip_adjustment": "neutral",
+        "rebalance_signal": "normal",
+        "extreme_discount": false,
+        "loss_warning": {
+          "available": false,
+          "cost": null,
+          "loss_pct": null,
+          "warning": false,
+          "message": "無持倉成本資料"
+        },
+        "risk_flags": [],
+        "main_force_1d": null,
+        "main_force_5d": null,
+        "main_force_10d": null,
+        "main_force_20d": null,
+        "ten_day_used": true
+      },
       "chip": {
         "institutional_1d": null,
         "institutional_5d": null,
@@ -351512,11 +351731,11 @@
       },
       "entry_timing": {
         "schema": "ENTRY-TIMING-2.0",
-        "status": "insufficient",
+        "status": "not_qualified",
         "current": {
           "status": "observe",
           "preferred": "observe",
-          "message": "價格歷史不足"
+          "message": "目前未達強勢股條件"
         },
         "backtest": null
       }
