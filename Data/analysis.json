@@ -1,6 +1,6 @@
 {
   "schema_version": "V3.4",
-  "generated_at": "2026-12-03 09:16:05",
+  "generated_at": "2026-12-03 11:39:49",
   "source": {
     "universe": "Data/universe.json",
     "prices": "Data/prices/",
@@ -69316,9 +69316,9 @@
         "low60": 206.0,
         "position60_pct": 47.9,
         "low60_ratio": 1.3325,
-        "volume": 91532786.0,
+        "volume": 91686786.0,
         "volume5_previous_avg": 90127286.8,
-        "volume_ratio_vs_previous_5": 1.0156,
+        "volume_ratio_vs_previous_5": 1.0173,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -69351,7 +69351,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.0156,
+        "volume_ratio": 1.0173,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -69398,7 +69398,7 @@
         "change1_pct": 8.07,
         "change5_pct": 12.5,
         "change20_pct": 10.24,
-        "volume_ratio": 1.0156,
+        "volume_ratio": 1.0173,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -72110,9 +72110,9 @@
         "low60": 57.3,
         "position60_pct": 30.5,
         "low60_ratio": 1.1501,
-        "volume": 11245766.0,
+        "volume": 11315766.0,
         "volume5_previous_avg": 14455661.4,
-        "volume_ratio_vs_previous_5": 0.7779,
+        "volume_ratio_vs_previous_5": 0.7828,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -72145,7 +72145,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.7779,
+        "volume_ratio": 0.7828,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -72192,7 +72192,7 @@
         "change1_pct": 2.33,
         "change5_pct": 4.77,
         "change20_pct": 1.38,
-        "volume_ratio": 0.7779,
+        "volume_ratio": 0.7828,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -110323,9 +110323,9 @@
         "low60": 500.0,
         "position60_pct": 27.42,
         "low60_ratio": 1.034,
-        "volume": 228423.0,
+        "volume": 305423.0,
         "volume5_previous_avg": 619313.8,
-        "volume_ratio_vs_previous_5": 0.3688,
+        "volume_ratio_vs_previous_5": 0.4932,
         "volume_signal": "明顯量縮"
       },
       "short_term": {
@@ -110358,7 +110358,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.3688,
+        "volume_ratio": 0.4932,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -110405,7 +110405,7 @@
         "change1_pct": -1.52,
         "change5_pct": -2.64,
         "change20_pct": -3.72,
-        "volume_ratio": 0.3688,
+        "volume_ratio": 0.4932,
         "volume_signal": "明顯量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -113939,9 +113939,9 @@
         "low60": 900.0,
         "position60_pct": 29.13,
         "low60_ratio": 1.3722,
-        "volume": 21093781.0,
+        "volume": 21169781.0,
         "volume5_previous_avg": 18966973.0,
-        "volume_ratio_vs_previous_5": 1.1121,
+        "volume_ratio_vs_previous_5": 1.1161,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -113974,7 +113974,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.1121,
+        "volume_ratio": 1.1161,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -114021,7 +114021,7 @@
         "change1_pct": 9.78,
         "change5_pct": 10.27,
         "change20_pct": 9.29,
-        "volume_ratio": 1.1121,
+        "volume_ratio": 1.1161,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -115914,9 +115914,9 @@
         "low60": 2000.0,
         "position60_pct": 53.85,
         "low60_ratio": 1.1575,
-        "volume": 24847280.0,
+        "volume": 25137280.0,
         "volume5_previous_avg": 45227529.2,
-        "volume_ratio_vs_previous_5": 0.5494,
+        "volume_ratio_vs_previous_5": 0.5558,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -115949,7 +115949,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.5494,
+        "volume_ratio": 0.5558,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -115996,7 +115996,7 @@
         "change1_pct": 0.22,
         "change5_pct": 7.93,
         "change20_pct": 3.35,
-        "volume_ratio": 0.5494,
+        "volume_ratio": 0.5558,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -117232,9 +117232,9 @@
         "low60": 1230.0,
         "position60_pct": 54.44,
         "low60_ratio": 1.3984,
-        "volume": 3894979.0,
+        "volume": 3943979.0,
         "volume5_previous_avg": 6761241.2,
-        "volume_ratio_vs_previous_5": 0.5761,
+        "volume_ratio_vs_previous_5": 0.5833,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -117267,7 +117267,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.5761,
+        "volume_ratio": 0.5833,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -117314,7 +117314,7 @@
         "change1_pct": 7.84,
         "change5_pct": 6.17,
         "change20_pct": 24.64,
-        "volume_ratio": 0.5761,
+        "volume_ratio": 0.5833,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -121996,9 +121996,9 @@
         "low60": 2810.0,
         "position60_pct": 53.44,
         "low60_ratio": 1.6352,
-        "volume": 5806933.0,
+        "volume": 5812933.0,
         "volume5_previous_avg": 7116244.2,
-        "volume_ratio_vs_previous_5": 0.816,
+        "volume_ratio_vs_previous_5": 0.8169,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -122031,7 +122031,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.816,
+        "volume_ratio": 0.8169,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -122078,7 +122078,7 @@
         "change1_pct": 9.93,
         "change5_pct": 25.55,
         "change20_pct": 12.07,
-        "volume_ratio": 0.816,
+        "volume_ratio": 0.8169,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -124469,9 +124469,9 @@
         "low60": 264.5,
         "position60_pct": 39.07,
         "low60_ratio": 1.3951,
-        "volume": 36652559.0,
+        "volume": 36656559.0,
         "volume5_previous_avg": 45003939.8,
-        "volume_ratio_vs_previous_5": 0.8144,
+        "volume_ratio_vs_previous_5": 0.8145,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -124504,7 +124504,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.8144,
+        "volume_ratio": 0.8145,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -124551,7 +124551,7 @@
         "change1_pct": 3.22,
         "change5_pct": 20.59,
         "change20_pct": 2.5,
-        "volume_ratio": 0.8144,
+        "volume_ratio": 0.8145,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -129732,9 +129732,9 @@
         "low60": 3350.0,
         "position60_pct": 33.33,
         "low60_ratio": 1.1925,
-        "volume": 8888674.0,
+        "volume": 8919674.0,
         "volume5_previous_avg": 13008506.4,
-        "volume_ratio_vs_previous_5": 0.6833,
+        "volume_ratio_vs_previous_5": 0.6857,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -129767,7 +129767,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.6833,
+        "volume_ratio": 0.6857,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -129814,7 +129814,7 @@
         "change1_pct": 1.78,
         "change5_pct": 7.83,
         "change20_pct": 15.46,
-        "volume_ratio": 0.6833,
+        "volume_ratio": 0.6857,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -142242,10 +142242,10 @@
         "low60": 95.0,
         "position60_pct": 38.33,
         "low60_ratio": 1.1211,
-        "volume": 25845762.0,
+        "volume": 44095762.0,
         "volume5_previous_avg": 32595193.4,
-        "volume_ratio_vs_previous_5": 0.7929,
-        "volume_signal": "量縮"
+        "volume_ratio_vs_previous_5": 1.3528,
+        "volume_signal": "正常"
       },
       "short_term": {
         "qualified": false,
@@ -142277,7 +142277,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.7929,
+        "volume_ratio": 1.3528,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -142324,8 +142324,8 @@
         "change1_pct": 1.43,
         "change5_pct": 6.5,
         "change20_pct": -5.75,
-        "volume_ratio": 0.7929,
-        "volume_signal": "量縮",
+        "volume_ratio": 1.3528,
+        "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
         "chip_adjustment": "neutral",
@@ -152302,9 +152302,9 @@
         "low60": 130.5,
         "position60_pct": 17.46,
         "low60_ratio": 1.0421,
-        "volume": 21917890.0,
+        "volume": 22293890.0,
         "volume5_previous_avg": 25529097.6,
-        "volume_ratio_vs_previous_5": 0.8585,
+        "volume_ratio_vs_previous_5": 0.8733,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -152337,7 +152337,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.8585,
+        "volume_ratio": 0.8733,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -152384,7 +152384,7 @@
         "change1_pct": -1.45,
         "change5_pct": -1.81,
         "change20_pct": -12.54,
-        "volume_ratio": 0.8585,
+        "volume_ratio": 0.8733,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -152630,9 +152630,9 @@
         "low60": 29.6,
         "position60_pct": 6.45,
         "low60_ratio": 1.0236,
-        "volume": 31152944.0,
+        "volume": 35618944.0,
         "volume5_previous_avg": 47582926.2,
-        "volume_ratio_vs_previous_5": 0.6547,
+        "volume_ratio_vs_previous_5": 0.7486,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -152665,7 +152665,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.6547,
+        "volume_ratio": 0.7486,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -152712,7 +152712,7 @@
         "change1_pct": -1.46,
         "change5_pct": -2.57,
         "change20_pct": -11.79,
-        "volume_ratio": 0.6547,
+        "volume_ratio": 0.7486,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -152794,9 +152794,9 @@
         "low60": 38.7,
         "position60_pct": 3.62,
         "low60_ratio": 1.0103,
-        "volume": 30481639.0,
+        "volume": 30631639.0,
         "volume5_previous_avg": 39848737.4,
-        "volume_ratio_vs_previous_5": 0.7649,
+        "volume_ratio_vs_previous_5": 0.7687,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -152829,7 +152829,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.7649,
+        "volume_ratio": 0.7687,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -152876,7 +152876,7 @@
         "change1_pct": 0.0,
         "change5_pct": -2.25,
         "change20_pct": -18.46,
-        "volume_ratio": 0.7649,
+        "volume_ratio": 0.7687,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -160211,9 +160211,9 @@
         "low60": 2205.0,
         "position60_pct": 56.76,
         "low60_ratio": 1.381,
-        "volume": 3457231.0,
+        "volume": 3464231.0,
         "volume5_previous_avg": 4288716.0,
-        "volume_ratio_vs_previous_5": 0.8061,
+        "volume_ratio_vs_previous_5": 0.8078,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -160246,7 +160246,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.8061,
+        "volume_ratio": 0.8078,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -160293,7 +160293,7 @@
         "change1_pct": 7.6,
         "change5_pct": 8.94,
         "change20_pct": 18.71,
-        "volume_ratio": 0.8061,
+        "volume_ratio": 0.8078,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -173872,9 +173872,9 @@
         "low60": 467.5,
         "position60_pct": 24.11,
         "low60_ratio": 1.3262,
-        "volume": 31878229.0,
+        "volume": 32056229.0,
         "volume5_previous_avg": 35488928.4,
-        "volume_ratio_vs_previous_5": 0.8983,
+        "volume_ratio_vs_previous_5": 0.9033,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -173907,7 +173907,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.8983,
+        "volume_ratio": 0.9033,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -173954,7 +173954,7 @@
         "change1_pct": 6.9,
         "change5_pct": 16.98,
         "change20_pct": -16.22,
-        "volume_ratio": 0.8983,
+        "volume_ratio": 0.9033,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -188010,9 +188010,9 @@
         "low60": 5070.0,
         "position60_pct": 43.79,
         "low60_ratio": 1.3057,
-        "volume": 2671559.0,
+        "volume": 2697559.0,
         "volume5_previous_avg": 2025579.0,
-        "volume_ratio_vs_previous_5": 1.3189,
+        "volume_ratio_vs_previous_5": 1.3317,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -188045,7 +188045,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.3189,
+        "volume_ratio": 1.3317,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -188092,7 +188092,7 @@
         "change1_pct": 3.76,
         "change5_pct": 22.82,
         "change20_pct": 3.36,
-        "volume_ratio": 1.3189,
+        "volume_ratio": 1.3317,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -202977,9 +202977,9 @@
         "low60": 2830.0,
         "position60_pct": 87.54,
         "low60_ratio": 1.4841,
-        "volume": 2754880.0,
+        "volume": 2759880.0,
         "volume5_previous_avg": 4042229.0,
-        "volume_ratio_vs_previous_5": 0.6815,
+        "volume_ratio_vs_previous_5": 0.6828,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -203012,7 +203012,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.6815,
+        "volume_ratio": 0.6828,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -203059,7 +203059,7 @@
         "change1_pct": 6.87,
         "change5_pct": 12.45,
         "change20_pct": 41.89,
-        "volume_ratio": 0.6815,
+        "volume_ratio": 0.6828,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",

@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-03T09:19:08.988736+00:00",
+  "generated_at": "2026-12-03T11:41:01.949847+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -24045,7 +24045,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 91532786.0
+        "volume": 91686786.0
       },
       "entry_timing": {
         "status": "observe",
@@ -25048,7 +25048,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 11245766.0
+        "volume": 11315766.0
       },
       "entry_timing": {
         "status": "observe",
@@ -38736,7 +38736,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 228423.0
+        "volume": 305423.0
       },
       "entry_timing": {
         "status": "observe",
@@ -40034,7 +40034,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 21093781.0
+        "volume": 21169781.0
       },
       "entry_timing": {
         "status": "observe",
@@ -40742,7 +40742,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 24847280.0
+        "volume": 25137280.0
       },
       "entry_timing": {
         "status": "observe",
@@ -41214,7 +41214,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 3894979.0
+        "volume": 3943979.0
       },
       "entry_timing": {
         "status": "observe",
@@ -42925,7 +42925,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 5806933.0
+        "volume": 5812933.0
       },
       "entry_timing": {
         "status": "observe",
@@ -43810,7 +43810,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 36652559.0
+        "volume": 36656559.0
       },
       "entry_timing": {
         "status": "observe",
@@ -45698,7 +45698,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 8888674.0
+        "volume": 8919674.0
       },
       "entry_timing": {
         "status": "observe",
@@ -50182,7 +50182,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 25845762.0
+        "volume": 44095762.0
       },
       "entry_timing": {
         "status": "observe",
@@ -53781,7 +53781,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 21917890.0
+        "volume": 22293890.0
       },
       "entry_timing": {
         "status": "observe",
@@ -53899,7 +53899,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 31152944.0
+        "volume": 35618944.0
       },
       "entry_timing": {
         "status": "observe",
@@ -53958,7 +53958,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 30481639.0
+        "volume": 30631639.0
       },
       "entry_timing": {
         "status": "observe",
@@ -56613,7 +56613,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 3457231.0
+        "volume": 3464231.0
       },
       "entry_timing": {
         "status": "observe",
@@ -61510,7 +61510,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 31878229.0
+        "volume": 32056229.0
       },
       "entry_timing": {
         "status": "observe",
@@ -66584,7 +66584,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 2671559.0
+        "volume": 2697559.0
       },
       "entry_timing": {
         "status": "observe",
@@ -71953,7 +71953,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 2754880.0
+        "volume": 2759880.0
       },
       "entry_timing": {
         "status": "observe",

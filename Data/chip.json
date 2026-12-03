@@ -1,6 +1,6 @@
 {
   "version": "UNIVERSE-CHIP-4.0",
-  "generated_at": "2026-12-03T16:44:08+08:00",
+  "generated_at": "2026-12-03T19:10:12+08:00",
   "latest_trade_date": "2026-12-03",
   "universe_count": 2328,
   "stock_count": 1957,
@@ -65,16 +65,16 @@
     },
     "TWSE_VOLUME": {
       "requests": 20,
-      "success": 20,
-      "request_error": 0,
+      "success": 19,
+      "request_error": 1,
       "json_error": 0,
       "empty": 0,
       "schema_error": 0,
-      "records": 847410,
-      "dates_with_records": 20,
-      "last_error": null,
-      "status": "ok",
-      "request_success_rate": 1.0
+      "records": 804472,
+      "dates_with_records": 19,
+      "last_error": "HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)",
+      "status": "request_error",
+      "request_success_rate": 0.95
     },
     "TWSE_DAYTRADE": {
       "requests": 20,
@@ -2943,7 +2943,6 @@
             "2026-12-01",
             "2026-11-30",
             "2026-11-27",
-            "2026-11-26",
             "2026-11-25",
             "2026-11-24",
             "2026-11-23",
@@ -4173,7 +4172,6 @@
             "2026-12-01",
             "2026-11-30",
             "2026-11-27",
-            "2026-11-26",
             "2026-11-25",
             "2026-11-24",
             "2026-11-23",
@@ -6957,7 +6955,6 @@
             "2026-12-01",
             "2026-11-30",
             "2026-11-27",
-            "2026-11-26",
             "2026-11-25",
             "2026-11-24",
             "2026-11-23",
@@ -8679,7 +8676,6 @@
             "2026-12-01",
             "2026-11-30",
             "2026-11-27",
-            "2026-11-26",
             "2026-11-25",
             "2026-11-24",
             "2026-11-23",
@@ -31292,7 +31288,6 @@
             "2026-12-01",
             "2026-11-30",
             "2026-11-27",
-            "2026-11-26",
             "2026-11-25",
             "2026-11-24",
             "2026-11-23",
@@ -33282,7 +33277,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 91532786.0,
+        "volume": 91686786.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -34676,7 +34671,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 11245766.0,
+        "volume": 11315766.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -41370,7 +41365,6 @@
             "2026-12-01",
             "2026-11-30",
             "2026-11-27",
-            "2026-11-26",
             "2026-11-25",
             "2026-11-24",
             "2026-11-23",
@@ -53587,7 +53581,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 228423.0,
+        "volume": 305423.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -55381,7 +55375,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 21093781.0,
+        "volume": 21169781.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -55843,7 +55837,6 @@
             "2026-12-01",
             "2026-11-30",
             "2026-11-27",
-            "2026-11-26",
             "2026-11-25",
             "2026-11-24",
             "2026-11-23",
@@ -56365,7 +56358,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 24847280.0,
+        "volume": 25137280.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -57021,7 +57014,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 3894979.0,
+        "volume": 3943979.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -59399,7 +59392,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 5806933.0,
+        "volume": 5812933.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -60629,7 +60622,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 36652559.0,
+        "volume": 36656559.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -61501,7 +61494,6 @@
             "2026-12-01",
             "2026-11-30",
             "2026-11-27",
-            "2026-11-26",
             "2026-11-25",
             "2026-11-24",
             "2026-11-23",
@@ -63252,7 +63244,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 8888674.0,
+        "volume": 8919674.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -69481,7 +69473,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 25845762.0,
+        "volume": 44095762.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -74391,7 +74383,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 21917890.0,
+        "volume": 22293890.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -74555,7 +74547,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 31152944.0,
+        "volume": 35618944.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -74637,7 +74629,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 30481639.0,
+        "volume": 30631639.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -78206,7 +78198,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 3457231.0,
+        "volume": 3464231.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -84900,7 +84892,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 31878229.0,
+        "volume": 32056229.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -91890,7 +91882,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 2671559.0,
+        "volume": 2697559.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -99239,7 +99231,7 @@
       },
       "trading": {
         "date": "2026-12-03",
-        "volume": 2754880.0,
+        "volume": 2759880.0,
         "day_trade_rate": null,
         "day_trade_volume": null
       },
@@ -116893,7 +116885,6 @@
             "2026-12-01",
             "2026-11-30",
             "2026-11-27",
-            "2026-11-26",
             "2026-11-25",
             "2026-11-24",
             "2026-11-23",
@@ -175603,7 +175594,6 @@
             "2026-12-01",
             "2026-11-30",
             "2026-11-27",
-            "2026-11-26",
             "2026-11-25",
             "2026-11-24",
             "2026-11-23",
