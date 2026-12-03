@@ -1,6 +1,6 @@
 {
   "version": "UNIVERSE-CHIP-4.0",
-  "generated_at": "2026-12-03T09:12:52+08:00",
+  "generated_at": "2026-12-03T12:14:29+08:00",
   "latest_trade_date": "2026-12-02",
   "universe_count": 2328,
   "stock_count": 1957,
@@ -104,16 +104,16 @@
     },
     "TPEX_VOLUME": {
       "requests": 20,
-      "success": 19,
-      "request_error": 1,
+      "success": 20,
+      "request_error": 0,
       "json_error": 0,
       "empty": 0,
-      "schema_error": 19,
+      "schema_error": 20,
       "records": 0,
       "dates_with_records": 0,
-      "last_error": "520 Server Error: <none> for url: https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php?l=zh-tw&o=json&d=115%2F11%2F26&s=0%2Casc",
-      "status": "request_error",
-      "request_success_rate": 0.95
+      "last_error": null,
+      "status": "schema_error",
+      "request_success_rate": 1.0
     },
     "TPEX_DAYTRADE": {
       "requests": 20,
