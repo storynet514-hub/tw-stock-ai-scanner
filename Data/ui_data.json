@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-04T02:49:35.970098+00:00",
+  "generated_at": "2026-12-04T04:28:34.373510+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -1090,9 +1090,9 @@
       "market": "TWSE",
       "instrument_type": "etf",
       "industry": "未分類",
-      "price": 11.68,
+      "price": 11.36,
       "change": null,
-      "change_pct": 5.99,
+      "change_pct": -2.74,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
@@ -1102,7 +1102,7 @@
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 951292.0
+        "volume": 928389.0
       },
       "entry_timing": {
         "status": "observe",
