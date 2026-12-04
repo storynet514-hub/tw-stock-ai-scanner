@@ -1,6 +1,6 @@
 {
   "version": "UNIVERSE-CHIP-4.0",
-  "generated_at": "2026-12-04T23:36:34+08:00",
+  "generated_at": "2026-12-05T01:24:46+08:00",
   "latest_trade_date": "2026-12-04",
   "universe_count": 2328,
   "stock_count": 1957,
@@ -25,12 +25,12 @@
   },
   "source_status": {
     "TWSE_T86": {
-      "requests": 46,
-      "success": 46,
+      "requests": 47,
+      "success": 47,
       "request_error": 0,
       "json_error": 0,
       "empty": 0,
-      "schema_error": 6,
+      "schema_error": 7,
       "records": 54172,
       "dates_with_records": 40,
       "last_error": null,
@@ -38,11 +38,11 @@
       "request_success_rate": 1.0
     },
     "TPEX_3INSTI": {
-      "requests": 46,
-      "success": 46,
+      "requests": 47,
+      "success": 47,
       "request_error": 0,
       "json_error": 0,
-      "empty": 6,
+      "empty": 7,
       "schema_error": 0,
       "records": 36096,
       "dates_with_records": 40,
