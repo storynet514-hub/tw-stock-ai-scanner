@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-07T15:34:58.320942+00:00",
+  "generated_at": "2026-12-07T20:40:02.414961+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -55883,9 +55883,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 57.94,
+        "ma20": 55.83,
         "weekly_ma20": null,
-        "rsi": 35.96,
+        "rsi": 34.6,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -59128,7 +59128,7 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 13.52,
+        "ma20": 13.09,
         "weekly_ma20": null,
         "rsi": 21.13,
         "kd_k": null,
@@ -83554,9 +83554,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 9.89,
+        "ma20": 9.6,
         "weekly_ma20": null,
-        "rsi": 46.07,
+        "rsi": 47.82,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -94465,17 +94465,17 @@
       "industry": "Tourism and Hospitality",
       "price": 13.1,
       "change": null,
-      "change_pct": -1.5,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 13.15,
+        "ma20": 12.81,
         "weekly_ma20": null,
-        "rsi": 48.5,
+        "rsi": 52.25,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 1000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -137421,9 +137421,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 39.41,
+        "ma20": 38.93,
         "weekly_ma20": null,
-        "rsi": 46.42,
+        "rsi": 46.11,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
