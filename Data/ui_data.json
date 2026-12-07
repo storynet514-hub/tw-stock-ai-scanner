@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-07T10:49:11.761592+00:00",
+  "generated_at": "2026-12-07T13:21:49.667907+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -52,7 +52,7 @@
       },
       {
         "industry": "Electronic Parts/Components",
-        "net_buy": 8016648.0,
+        "net_buy": 7665648.0,
         "valid_stocks": 201
       },
       {
@@ -2628,12 +2628,12 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": null,
-        "institutional_net_5d": null,
-        "institutional_net_20d": null,
-        "foreign_net_1d": null,
-        "trust_net_1d": null,
-        "dealer_net_1d": null
+        "institutional_net_1d": 0.0,
+        "institutional_net_5d": 0.0,
+        "institutional_net_20d": 8900.0,
+        "foreign_net_1d": 0.0,
+        "trust_net_1d": 0.0,
+        "dealer_net_1d": 0.0
       },
       "backend": {
         "status": "ok",
@@ -3867,12 +3867,12 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": null,
-        "institutional_net_5d": null,
-        "institutional_net_20d": null,
-        "foreign_net_1d": null,
-        "trust_net_1d": null,
-        "dealer_net_1d": null
+        "institutional_net_1d": 0.0,
+        "institutional_net_5d": 0.0,
+        "institutional_net_20d": 0.0,
+        "foreign_net_1d": 0.0,
+        "trust_net_1d": 0.0,
+        "dealer_net_1d": 0.0
       },
       "backend": {
         "status": "ok",
@@ -4398,12 +4398,12 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": null,
-        "institutional_net_5d": null,
-        "institutional_net_20d": null,
-        "foreign_net_1d": null,
-        "trust_net_1d": null,
-        "dealer_net_1d": null
+        "institutional_net_1d": 0.0,
+        "institutional_net_5d": 0.0,
+        "institutional_net_20d": 0.0,
+        "foreign_net_1d": 0.0,
+        "trust_net_1d": 0.0,
+        "dealer_net_1d": 0.0
       },
       "backend": {
         "status": "ok",
@@ -30243,11 +30243,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": 6704.0,
-        "institutional_net_5d": -747354.0,
-        "institutional_net_20d": -3652909.0,
+        "institutional_net_1d": 82704.0,
+        "institutional_net_5d": -671354.0,
+        "institutional_net_20d": -3576909.0,
         "foreign_net_1d": -423543.0,
-        "trust_net_1d": 437000.0,
+        "trust_net_1d": 513000.0,
         "dealer_net_1d": -6753.0
       },
       "backend": {
@@ -37267,11 +37267,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": 195588.0,
-        "institutional_net_5d": -192852.0,
-        "institutional_net_20d": -686129.0,
+        "institutional_net_1d": 175588.0,
+        "institutional_net_5d": -212852.0,
+        "institutional_net_20d": -706129.0,
         "foreign_net_1d": 188762.0,
-        "trust_net_1d": 358.0,
+        "trust_net_1d": -19642.0,
         "dealer_net_1d": 6468.0
       },
       "backend": {
@@ -40807,11 +40807,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": -6105333.0,
-        "institutional_net_5d": -10996739.0,
-        "institutional_net_20d": -92911125.0,
+        "institutional_net_1d": -6105507.0,
+        "institutional_net_5d": -10996913.0,
+        "institutional_net_20d": -92911299.0,
         "foreign_net_1d": -3972145.0,
-        "trust_net_1d": -3043998.0,
+        "trust_net_1d": -3044172.0,
         "dealer_net_1d": 910810.0
       },
       "backend": {
@@ -41869,11 +41869,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": 367466.0,
-        "institutional_net_5d": 1869877.0,
-        "institutional_net_20d": 265781.0,
+        "institutional_net_1d": 342466.0,
+        "institutional_net_5d": 1844877.0,
+        "institutional_net_20d": 240781.0,
         "foreign_net_1d": -823933.0,
-        "trust_net_1d": 1196000.0,
+        "trust_net_1d": 1171000.0,
         "dealer_net_1d": -4601.0
       },
       "backend": {
@@ -42813,11 +42813,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": 152816.0,
-        "institutional_net_5d": 2277928.0,
-        "institutional_net_20d": 6987568.0,
+        "institutional_net_1d": 208816.0,
+        "institutional_net_5d": 2333928.0,
+        "institutional_net_20d": 7043568.0,
         "foreign_net_1d": 39767.0,
-        "trust_net_1d": 69000.0,
+        "trust_net_1d": 125000.0,
         "dealer_net_1d": 44049.0
       },
       "backend": {
@@ -57799,11 +57799,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": -1963982.0,
-        "institutional_net_5d": -469238.0,
-        "institutional_net_20d": -15390044.0,
+        "institutional_net_1d": -2114982.0,
+        "institutional_net_5d": -620238.0,
+        "institutional_net_20d": -15541044.0,
         "foreign_net_1d": -1555284.0,
-        "trust_net_1d": -103000.0,
+        "trust_net_1d": -254000.0,
         "dealer_net_1d": -305698.0
       },
       "backend": {
@@ -60100,11 +60100,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": -2430149.0,
-        "institutional_net_5d": 19512000.0,
-        "institutional_net_20d": 20305237.0,
+        "institutional_net_1d": -2808149.0,
+        "institutional_net_5d": 19134000.0,
+        "institutional_net_20d": 19927237.0,
         "foreign_net_1d": -1132133.0,
-        "trust_net_1d": -1206000.0,
+        "trust_net_1d": -1584000.0,
         "dealer_net_1d": -92016.0
       },
       "backend": {
@@ -60513,11 +60513,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": 12325.0,
-        "institutional_net_5d": -142937.0,
-        "institutional_net_20d": -460001.0,
+        "institutional_net_1d": 7325.0,
+        "institutional_net_5d": -147937.0,
+        "institutional_net_20d": -465001.0,
         "foreign_net_1d": 15364.0,
-        "trust_net_1d": 0.0,
+        "trust_net_1d": -5000.0,
         "dealer_net_1d": -3039.0
       },
       "backend": {
@@ -62637,11 +62637,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": 1087407.0,
-        "institutional_net_5d": 13400315.0,
-        "institutional_net_20d": 2958124.0,
+        "institutional_net_1d": 2061407.0,
+        "institutional_net_5d": 14374315.0,
+        "institutional_net_20d": 3932124.0,
         "foreign_net_1d": 1498183.0,
-        "trust_net_1d": -407000.0,
+        "trust_net_1d": 567000.0,
         "dealer_net_1d": -3776.0
       },
       "backend": {
@@ -68714,11 +68714,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": -66978.0,
-        "institutional_net_5d": 369023.0,
-        "institutional_net_20d": -1071777.0,
+        "institutional_net_1d": -64978.0,
+        "institutional_net_5d": 371023.0,
+        "institutional_net_20d": -1069777.0,
         "foreign_net_1d": -69961.0,
-        "trust_net_1d": 0.0,
+        "trust_net_1d": 2000.0,
         "dealer_net_1d": 2983.0
       },
       "backend": {
@@ -73729,11 +73729,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": -515246.0,
-        "institutional_net_5d": 4042149.0,
-        "institutional_net_20d": -17896334.0,
+        "institutional_net_1d": -376246.0,
+        "institutional_net_5d": 4181149.0,
+        "institutional_net_20d": -17757334.0,
         "foreign_net_1d": -30929.0,
-        "trust_net_1d": -336000.0,
+        "trust_net_1d": -197000.0,
         "dealer_net_1d": -148317.0
       },
       "backend": {
@@ -84880,11 +84880,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": 219965.0,
-        "institutional_net_5d": 207308.0,
-        "institutional_net_20d": -3201129.0,
+        "institutional_net_1d": 83965.0,
+        "institutional_net_5d": 71308.0,
+        "institutional_net_20d": -3337129.0,
         "foreign_net_1d": 126040.0,
-        "trust_net_1d": -119283.0,
+        "trust_net_1d": -255283.0,
         "dealer_net_1d": 213208.0
       },
       "backend": {
@@ -105884,11 +105884,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": -223201.0,
-        "institutional_net_5d": 379851.0,
-        "institutional_net_20d": 3171942.0,
+        "institutional_net_1d": -129201.0,
+        "institutional_net_5d": 473851.0,
+        "institutional_net_20d": 3265942.0,
         "foreign_net_1d": -310987.0,
-        "trust_net_1d": 75000.0,
+        "trust_net_1d": 169000.0,
         "dealer_net_1d": 12786.0
       },
       "backend": {
@@ -107595,11 +107595,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": 138885.0,
-        "institutional_net_5d": -128891.0,
-        "institutional_net_20d": 1475375.0,
+        "institutional_net_1d": 71885.0,
+        "institutional_net_5d": -195891.0,
+        "institutional_net_20d": 1408375.0,
         "foreign_net_1d": 144992.0,
-        "trust_net_1d": -17000.0,
+        "trust_net_1d": -84000.0,
         "dealer_net_1d": 10893.0
       },
       "backend": {
@@ -108008,11 +108008,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": -48187.0,
-        "institutional_net_5d": 969390.0,
-        "institutional_net_20d": 1908885.0,
+        "institutional_net_1d": -40187.0,
+        "institutional_net_5d": 977390.0,
+        "institutional_net_20d": 1916885.0,
         "foreign_net_1d": -45914.0,
-        "trust_net_1d": -1000.0,
+        "trust_net_1d": 7000.0,
         "dealer_net_1d": -1273.0
       },
       "backend": {
@@ -125059,11 +125059,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": -9294.0,
-        "institutional_net_5d": -237374.0,
-        "institutional_net_20d": 62070.0,
+        "institutional_net_1d": -35294.0,
+        "institutional_net_5d": -263374.0,
+        "institutional_net_20d": 36070.0,
         "foreign_net_1d": -4961.0,
-        "trust_net_1d": 0.0,
+        "trust_net_1d": -26000.0,
         "dealer_net_1d": -4333.0
       },
       "backend": {
@@ -126239,11 +126239,11 @@
       },
       "chip": {
         "date": "2026-12-07",
-        "institutional_net_1d": -88309.0,
-        "institutional_net_5d": -5372416.0,
-        "institutional_net_20d": -8199497.0,
+        "institutional_net_1d": -268309.0,
+        "institutional_net_5d": -5552416.0,
+        "institutional_net_20d": -8379497.0,
         "foreign_net_1d": 525513.0,
-        "trust_net_1d": -563000.0,
+        "trust_net_1d": -743000.0,
         "dealer_net_1d": -50822.0
       },
       "backend": {
