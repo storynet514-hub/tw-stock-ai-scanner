@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-08T15:15:53.514076+00:00",
+  "generated_at": "2026-12-08T19:37:49.184204+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -114132,9 +114132,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 30.96,
+        "ma20": 30.74,
         "weekly_ma20": null,
-        "rsi": 37.38,
+        "rsi": 36.32,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -124925,17 +124925,17 @@
       "industry": "Green Energy and Environmental Services",
       "price": 86.7,
       "change": null,
-      "change_pct": 0.12,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 89.18,
+        "ma20": 89.07,
         "weekly_ma20": null,
-        "rsi": 44.8,
+        "rsi": 44.74,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 6000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
