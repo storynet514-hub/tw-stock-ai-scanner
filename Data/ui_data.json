@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-09T16:06:32.037931+00:00",
+  "generated_at": "2026-12-09T18:10:02.158736+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -124,7 +124,6 @@
     ],
     "etf": [
       "00985D",
-      "00707R",
       "00972",
       "00875",
       "00702",
@@ -132,7 +131,8 @@
       "00687C",
       "00682U",
       "00638R",
-      "009830"
+      "009830",
+      "00425A"
     ],
     "bond": [
       "00983B",
@@ -6529,17 +6529,17 @@
       "industry": "未分類",
       "price": 32.78,
       "change": null,
-      "change_pct": 0.15,
-      "strength": "強勢",
+      "change_pct": -0.0,
+      "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 32.26,
+        "ma20": 32.37,
         "weekly_ma20": null,
-        "rsi": 93.18,
+        "rsi": 94.62,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 15000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -37744,9 +37744,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 11.08,
+        "ma20": 11.07,
         "weekly_ma20": null,
-        "rsi": 39.1,
+        "rsi": 38.36,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -38153,17 +38153,17 @@
       "industry": "Iron & Steel",
       "price": 25.45,
       "change": null,
-      "change_pct": 1.39,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 25.59,
+        "ma20": 25.5,
         "weekly_ma20": null,
-        "rsi": 48.17,
+        "rsi": 48.41,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 1000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -111146,13 +111146,13 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 31.25,
+        "ma20": 30.78,
         "weekly_ma20": null,
-        "rsi": 44.69,
+        "rsi": 46.34,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 2000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -117400,9 +117400,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 41.11,
+        "ma20": 41.5,
         "weekly_ma20": null,
-        "rsi": 54.82,
+        "rsi": 53.6,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -127725,7 +127725,7 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 6.92,
+        "ma20": 5.86,
         "weekly_ma20": null,
         "rsi": 10.56,
         "kd_k": null,
