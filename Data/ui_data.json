@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-10T16:01:29.489800+00:00",
+  "generated_at": "2026-12-10T17:56:31.255425+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -30232,9 +30232,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 6.88,
+        "ma20": 6.68,
         "weekly_ma20": null,
-        "rsi": 42.62,
+        "rsi": 44.73,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -45212,19 +45212,19 @@
       "market": "TWSE",
       "instrument_type": "stock",
       "industry": "Electronic Parts/Components",
-      "price": 7.91,
+      "price": 10.87,
       "change": null,
-      "change_pct": -3.54,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 8.88,
+        "ma20": 9.12,
         "weekly_ma20": null,
-        "rsi": 31.23,
+        "rsi": 64.25,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 203082.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -55779,9 +55779,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 43.51,
+        "ma20": 43.4,
         "weekly_ma20": null,
-        "rsi": 37.81,
+        "rsi": 36.43,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -59905,17 +59905,17 @@
       "industry": "Digital and Cloud Services",
       "price": 15.2,
       "change": null,
-      "change_pct": 4.83,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 14.78,
+        "ma20": 14.81,
         "weekly_ma20": null,
-        "rsi": 60.76,
+        "rsi": 61.63,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 1000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -77674,13 +77674,13 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 40.23,
+        "ma20": 40.06,
         "weekly_ma20": null,
-        "rsi": 44.36,
+        "rsi": 44.65,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 2000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -114080,9 +114080,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 44.85,
+        "ma20": 44.94,
         "weekly_ma20": null,
-        "rsi": 46.55,
+        "rsi": 47.09,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -127528,17 +127528,17 @@
       "industry": "Tourism and Hospitality",
       "price": 40.8,
       "change": null,
-      "change_pct": 5.15,
-      "strength": "中性",
+      "change_pct": -0.0,
+      "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 39.58,
+        "ma20": 39.48,
         "weekly_ma20": null,
-        "rsi": 53.64,
+        "rsi": 55.64,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 18000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
