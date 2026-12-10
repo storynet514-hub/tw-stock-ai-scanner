@@ -1,6 +1,6 @@
 {
   "version": "UNIVERSE-BUILD",
-  "generated_at": "2026-12-10T08:23:28.291496+08:00",
+  "generated_at": "2026-12-10T23:25:31.458490+08:00",
   "universe_count": 2333,
   "stock_count": 1957,
   "etf_count": 376,
@@ -27484,12 +27484,12 @@
     "5321": {
       "symbol": "5321",
       "full_symbol": "5321.TWO",
-      "name": "U.R.",
+      "name": "V-COLOR CORP.",
       "market": "TPEX",
       "type": "STOCK",
       "instrument_type": "STOCK",
       "status": "active",
-      "listed_date": "1996/12/30",
+      "listed_date": "2026/12/11",
       "cfi_code": "ESVUFR",
       "category": "STOCK",
       "industry": "Digital and Cloud Services",
