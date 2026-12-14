@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-14T16:37:42.639811+00:00",
+  "generated_at": "2026-12-14T18:33:06.073906+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -71848,17 +71848,17 @@
       "industry": "CULTURAL AND CREATIVE INDUSTRY",
       "price": 11.55,
       "change": null,
-      "change_pct": 5.48,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 11.61,
+        "ma20": 11.06,
         "weekly_ma20": null,
-        "rsi": 45.26,
+        "rsi": 49.03,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 2000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -100762,9 +100762,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 19.22,
+        "ma20": 19.2,
         "weekly_ma20": null,
-        "rsi": 42.16,
+        "rsi": 40.35,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -102823,17 +102823,17 @@
       "industry": "Digital and Cloud Services",
       "price": 13.15,
       "change": null,
-      "change_pct": 0.0,
+      "change_pct": -0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 14.45,
+        "ma20": 14.24,
         "weekly_ma20": null,
-        "rsi": 35.61,
+        "rsi": 36.6,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 2000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -112326,9 +112326,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 27.93,
+        "ma20": 27.84,
         "weekly_ma20": null,
-        "rsi": 50.95,
+        "rsi": 51.49,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -118934,9 +118934,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 126.08,
+        "ma20": 126.42,
         "weekly_ma20": null,
-        "rsi": 53.13,
+        "rsi": 52.37,
         "kd_k": null,
         "kd_d": null,
         "macd": null,

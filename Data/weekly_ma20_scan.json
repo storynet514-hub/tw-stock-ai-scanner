@@ -1,7 +1,7 @@
 {
   "schema_version": "weekly-ma20-scan-v1.0",
   "scan_date": "2026-12-14",
-  "generated_at": "2026-12-14T16:36:24.152587+00:00",
+  "generated_at": "2026-12-14T18:32:16.004167+00:00",
   "market_scope": [
     "TWSE",
     "TPEX"
@@ -1744,7 +1744,7 @@
       "distance_pct": 3.65,
       "weekly_bars": 20,
       "ma_start_date": "2026-07-31",
-      "last_completed_week_date": "2026-12-10"
+      "last_completed_week_date": "2026-12-11"
     },
     {
       "symbol": "5876",
