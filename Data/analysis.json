@@ -1,6 +1,6 @@
 {
   "schema_version": "V3.4",
-  "generated_at": "2026-12-15 08:47:43",
+  "generated_at": "2026-12-15 20:57:46",
   "source": {
     "universe": "Data/universe.json",
     "prices": "Data/prices/",
@@ -146,8 +146,8 @@
     "core_score_distribution": {
       "0": 1520,
       "1": 398,
-      "2": 291,
-      "3": 103,
+      "2": 292,
+      "3": 102,
       "4": 21,
       "5": 1
     },
@@ -3020,9 +3020,9 @@
         "low60": 7.02,
         "position60_pct": 4.98,
         "low60_ratio": 1.0313,
-        "volume": 83528735.0,
+        "volume": 86028735.0,
         "volume5_previous_avg": 129674425.4,
-        "volume_ratio_vs_previous_5": 0.6441,
+        "volume_ratio_vs_previous_5": 0.6634,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -3055,7 +3055,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.6441,
+        "volume_ratio": 0.6634,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -3102,7 +3102,7 @@
         "change1_pct": -2.69,
         "change5_pct": -8.59,
         "change20_pct": -8.93,
-        "volume_ratio": 0.6441,
+        "volume_ratio": 0.6634,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -8749,29 +8749,29 @@
       "name": "FB SSE180+R",
       "market": "TWSE",
       "status": "complete",
-      "latest_date": "2026-12-04",
-      "history_count": 223,
+      "latest_date": "2026-12-14",
+      "history_count": 229,
       "metrics": {
         "price": 8.17,
         "ma5": 8.17,
-        "ma20": 7.94,
-        "ma60": 8.14,
+        "ma20": 8.03,
+        "ma60": 8.09,
         "price_above_ma20": true,
         "ma20_up": true,
         "price_above_ma20_and_ma20_up": true,
-        "ma20_ratio": 1.0294,
-        "bias20_pct": 2.94,
+        "ma20_ratio": 1.0179,
+        "bias20_pct": 1.79,
         "change1_pct": 0.0,
-        "change5_pct": 6.1,
+        "change5_pct": 0.0,
         "change20_pct": 3.81,
-        "high60": 8.77,
+        "high60": 8.33,
         "low60": 7.7,
-        "position60_pct": 43.93,
+        "position60_pct": 74.6,
         "low60_ratio": 1.061,
         "volume": 0.0,
-        "volume5_previous_avg": 4400.0,
-        "volume_ratio_vs_previous_5": 0.0,
-        "volume_signal": "明顯量縮"
+        "volume5_previous_avg": 0.0,
+        "volume_ratio_vs_previous_5": null,
+        "volume_signal": "資料不足"
       },
       "short_term": {
         "qualified": false,
@@ -8791,19 +8791,19 @@
         "direction": "中性",
         "rsi": 66.2,
         "macd": {
-          "macd": 0.0266,
-          "signal": -0.026,
-          "histogram": 0.0526,
+          "macd": 0.0532,
+          "signal": 0.0293,
+          "histogram": 0.0239,
           "golden_cross": false,
           "status": "complete"
         },
         "kd": {
-          "k": 91.3,
-          "d": 78.38,
+          "k": 71.46,
+          "d": 83.61,
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.0,
+        "volume_ratio": null,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -8834,28 +8834,28 @@
         "ten_day_chip_used": true,
         "history_requirement": {
           "minimum": 60,
-          "actual": 223,
+          "actual": 229,
           "passed": true
         },
         "qualification_blocked": false,
         "qualification_block_reason": null
       },
       "dca": {
-        "action": "觀察",
+        "action": "高檔觀察",
         "level": 1,
-        "ma20_ratio": 1.0294,
+        "ma20_ratio": 1.0179,
         "low60_ratio": 1.061,
-        "bias20_pct": 2.94,
-        "position60_pct": 43.93,
+        "bias20_pct": 1.79,
+        "position60_pct": 74.6,
         "change1_pct": 0.0,
-        "change5_pct": 6.1,
+        "change5_pct": 0.0,
         "change20_pct": 3.81,
-        "volume_ratio": 0.0,
-        "volume_signal": "明顯量縮",
+        "volume_ratio": null,
+        "volume_signal": "資料不足",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
         "chip_adjustment": "neutral",
-        "rebalance_signal": "偏高",
+        "rebalance_signal": "高檔",
         "extreme_discount": false,
         "loss_warning": {
           "available": false,
@@ -8865,7 +8865,7 @@
           "message": "無持倉成本資料"
         },
         "risk_flags": [
-          "成交量明顯萎縮"
+          "60日高檔"
         ],
         "main_force_1d": null,
         "main_force_5d": null,
@@ -11225,29 +11225,29 @@
       "name": "CSZSME+R",
       "market": "TWSE",
       "status": "complete",
-      "latest_date": "2026-12-04",
-      "history_count": 223,
+      "latest_date": "2026-12-14",
+      "history_count": 229,
       "metrics": {
         "price": 2.98,
         "ma5": 2.98,
-        "ma20": 3.1,
-        "ma60": 3.41,
+        "ma20": 3.03,
+        "ma60": 3.33,
         "price_above_ma20": false,
         "ma20_up": false,
         "price_above_ma20_and_ma20_up": false,
-        "ma20_ratio": 0.961,
-        "bias20_pct": -3.9,
+        "ma20_ratio": 0.9848,
+        "bias20_pct": -1.52,
         "change1_pct": 0.0,
         "change5_pct": 0.0,
-        "change20_pct": -7.45,
+        "change20_pct": -5.7,
         "high60": 3.88,
         "low60": 2.97,
         "position60_pct": 1.1,
         "low60_ratio": 1.0034,
         "volume": 0.0,
-        "volume5_previous_avg": 1000.0,
-        "volume_ratio_vs_previous_5": 0.0,
-        "volume_signal": "明顯量縮"
+        "volume5_previous_avg": 0.0,
+        "volume_ratio_vs_previous_5": null,
+        "volume_signal": "資料不足"
       },
       "short_term": {
         "qualified": false,
@@ -11267,19 +11267,19 @@
         "direction": "中性",
         "rsi": 27.01,
         "macd": {
-          "macd": -0.1009,
-          "signal": -0.1035,
-          "histogram": 0.0026,
+          "macd": -0.0776,
+          "signal": -0.0901,
+          "histogram": 0.0125,
           "golden_cross": false,
           "status": "complete"
         },
         "kd": {
-          "k": 7.57,
-          "d": 12.72,
+          "k": 45.73,
+          "d": 35.98,
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.0,
+        "volume_ratio": null,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -11310,24 +11310,24 @@
         "ten_day_chip_used": true,
         "history_requirement": {
           "minimum": 60,
-          "actual": 223,
+          "actual": 229,
           "passed": true
         },
         "qualification_blocked": false,
         "qualification_block_reason": null
       },
       "dca": {
-        "action": "積極買進",
-        "level": 3,
-        "ma20_ratio": 0.961,
+        "action": "正常買進",
+        "level": 2,
+        "ma20_ratio": 0.9848,
         "low60_ratio": 1.0034,
-        "bias20_pct": -3.9,
+        "bias20_pct": -1.52,
         "position60_pct": 1.1,
         "change1_pct": 0.0,
         "change5_pct": 0.0,
-        "change20_pct": -7.45,
-        "volume_ratio": 0.0,
-        "volume_signal": "明顯量縮",
+        "change20_pct": -5.7,
+        "volume_ratio": null,
+        "volume_signal": "資料不足",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
         "chip_adjustment": "neutral",
@@ -11340,9 +11340,7 @@
           "warning": false,
           "message": "無持倉成本資料"
         },
-        "risk_flags": [
-          "成交量明顯萎縮"
-        ],
+        "risk_flags": [],
         "main_force_1d": null,
         "main_force_5d": null,
         "main_force_10d": null,
@@ -64565,9 +64563,9 @@
         "low60": 23.0,
         "position60_pct": 0.0,
         "low60_ratio": 1.0,
-        "volume": 26003154.0,
+        "volume": 27003154.0,
         "volume5_previous_avg": 15593038.6,
-        "volume_ratio_vs_previous_5": 1.6676,
+        "volume_ratio_vs_previous_5": 1.7317,
         "volume_signal": "放量"
       },
       "short_term": {
@@ -64600,7 +64598,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.6676,
+        "volume_ratio": 1.7317,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -64647,7 +64645,7 @@
         "change1_pct": -2.13,
         "change5_pct": -5.74,
         "change20_pct": -13.37,
-        "volume_ratio": 1.6676,
+        "volume_ratio": 1.7317,
         "volume_signal": "放量",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -70175,9 +70173,9 @@
         "low60": 186.5,
         "position60_pct": 0.0,
         "low60_ratio": 1.0,
-        "volume": 81974835.0,
+        "volume": 82824835.0,
         "volume5_previous_avg": 68534356.0,
-        "volume_ratio_vs_previous_5": 1.1961,
+        "volume_ratio_vs_previous_5": 1.2085,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -70210,7 +70208,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.1961,
+        "volume_ratio": 1.2085,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -70257,7 +70255,7 @@
         "change1_pct": -7.44,
         "change5_pct": -20.13,
         "change20_pct": -28.68,
-        "volume_ratio": 1.1961,
+        "volume_ratio": 1.2085,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -116214,9 +116212,9 @@
         "low60": 296.0,
         "position60_pct": 9.69,
         "low60_ratio": 1.1149,
-        "volume": 33272469.0,
+        "volume": 33772469.0,
         "volume5_previous_avg": 26855258.4,
-        "volume_ratio_vs_previous_5": 1.239,
+        "volume_ratio_vs_previous_5": 1.2576,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -116249,7 +116247,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.239,
+        "volume_ratio": 1.2576,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -116296,7 +116294,7 @@
         "change1_pct": 1.85,
         "change5_pct": -7.82,
         "change20_pct": -8.59,
-        "volume_ratio": 1.239,
+        "volume_ratio": 1.2576,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -116706,9 +116704,9 @@
         "low60": 2000.0,
         "position60_pct": 0.0,
         "low60_ratio": 1.0,
-        "volume": 35102506.0,
+        "volume": 36160506.0,
         "volume5_previous_avg": 33309163.0,
-        "volume_ratio_vs_previous_5": 1.0538,
+        "volume_ratio_vs_previous_5": 1.0856,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -116741,7 +116739,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.0538,
+        "volume_ratio": 1.0856,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -116788,7 +116786,7 @@
         "change1_pct": -2.44,
         "change5_pct": -6.1,
         "change20_pct": -7.83,
-        "volume_ratio": 1.0538,
+        "volume_ratio": 1.0856,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -117854,9 +117852,9 @@
         "low60": 89.2,
         "position60_pct": 4.68,
         "low60_ratio": 1.0482,
-        "volume": 46653707.0,
+        "volume": 47303707.0,
         "volume5_previous_avg": 62430881.6,
-        "volume_ratio_vs_previous_5": 0.7473,
+        "volume_ratio_vs_previous_5": 0.7577,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -117889,7 +117887,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.7473,
+        "volume_ratio": 0.7577,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -117936,7 +117934,7 @@
         "change1_pct": -3.01,
         "change5_pct": -15.77,
         "change20_pct": -15.38,
-        "volume_ratio": 0.7473,
+        "volume_ratio": 0.7577,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -118018,9 +118016,9 @@
         "low60": 1230.0,
         "position60_pct": 39.44,
         "low60_ratio": 1.2886,
-        "volume": 4043513.0,
+        "volume": 4093513.0,
         "volume5_previous_avg": 7157130.0,
-        "volume_ratio_vs_previous_5": 0.565,
+        "volume_ratio_vs_previous_5": 0.5719,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -118053,7 +118051,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.565,
+        "volume_ratio": 0.5719,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -118100,7 +118098,7 @@
         "change1_pct": -4.23,
         "change5_pct": 4.97,
         "change20_pct": 19.17,
-        "volume_ratio": 0.565,
+        "volume_ratio": 0.5719,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -119988,9 +119986,9 @@
         "low60": 927.0,
         "position60_pct": 0.93,
         "low60_ratio": 1.0151,
-        "volume": 3448908.0,
+        "volume": 4207908.0,
         "volume5_previous_avg": 2881427.0,
-        "volume_ratio_vs_previous_5": 1.1969,
+        "volume_ratio_vs_previous_5": 1.4604,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -120023,7 +120021,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.1969,
+        "volume_ratio": 1.4604,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -120070,7 +120068,7 @@
         "change1_pct": -5.05,
         "change5_pct": -17.82,
         "change20_pct": -17.09,
-        "volume_ratio": 1.1969,
+        "volume_ratio": 1.4604,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -123928,9 +123926,9 @@
         "low60": 520.0,
         "position60_pct": 63.64,
         "low60_ratio": 1.2692,
-        "volume": 4513527.0,
+        "volume": 4732527.0,
         "volume5_previous_avg": 4299029.6,
-        "volume_ratio_vs_previous_5": 1.0499,
+        "volume_ratio_vs_previous_5": 1.1008,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -123963,7 +123961,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.0499,
+        "volume_ratio": 1.1008,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -124010,7 +124008,7 @@
         "change1_pct": -2.37,
         "change5_pct": 0.92,
         "change20_pct": 17.02,
-        "volume_ratio": 1.0499,
+        "volume_ratio": 1.1008,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -130502,9 +130500,9 @@
         "low60": 3350.0,
         "position60_pct": 0.26,
         "low60_ratio": 1.0015,
-        "volume": 7167743.0,
+        "volume": 7614743.0,
         "volume5_previous_avg": 8506811.8,
-        "volume_ratio_vs_previous_5": 0.8426,
+        "volume_ratio_vs_previous_5": 0.8951,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -130537,7 +130535,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.8426,
+        "volume_ratio": 0.8951,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -130584,7 +130582,7 @@
         "change1_pct": -2.75,
         "change5_pct": -11.13,
         "change20_pct": -12.63,
-        "volume_ratio": 0.8426,
+        "volume_ratio": 0.8951,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -153674,9 +153672,9 @@
         "low60": 55.0,
         "position60_pct": 0.0,
         "low60_ratio": 1.0,
-        "volume": 23684827.0,
+        "volume": 24175827.0,
         "volume5_previous_avg": 16991141.0,
-        "volume_ratio_vs_previous_5": 1.394,
+        "volume_ratio_vs_previous_5": 1.4228,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -153709,7 +153707,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.394,
+        "volume_ratio": 1.4228,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -153756,7 +153754,7 @@
         "change1_pct": -5.17,
         "change5_pct": -11.0,
         "change20_pct": -19.12,
-        "volume_ratio": 1.394,
+        "volume_ratio": 1.4228,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -154494,9 +154492,9 @@
         "low60": 55.3,
         "position60_pct": 0.0,
         "low60_ratio": 1.0,
-        "volume": 53906410.0,
+        "volume": 55139410.0,
         "volume5_previous_avg": 53715196.0,
-        "volume_ratio_vs_previous_5": 1.0036,
+        "volume_ratio_vs_previous_5": 1.0265,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -154529,7 +154527,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.0036,
+        "volume_ratio": 1.0265,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -154576,7 +154574,7 @@
         "change1_pct": -3.32,
         "change5_pct": -10.37,
         "change20_pct": -28.65,
-        "volume_ratio": 1.0036,
+        "volume_ratio": 1.0265,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -160915,9 +160913,9 @@
         "low60": 2205.0,
         "position60_pct": 0.0,
         "low60_ratio": 1.0,
-        "volume": 3077493.0,
+        "volume": 3092493.0,
         "volume5_previous_avg": 2774007.2,
-        "volume_ratio_vs_previous_5": 1.1094,
+        "volume_ratio_vs_previous_5": 1.1148,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -160950,7 +160948,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.1094,
+        "volume_ratio": 1.1148,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -160997,7 +160995,7 @@
         "change1_pct": -5.57,
         "change5_pct": -15.68,
         "change20_pct": -10.73,
-        "volume_ratio": 1.1094,
+        "volume_ratio": 1.1148,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -161735,9 +161733,9 @@
         "low60": 237.5,
         "position60_pct": 44.26,
         "low60_ratio": 1.1705,
-        "volume": 1091537.0,
+        "volume": 1188537.0,
         "volume5_previous_avg": 1357704.4,
-        "volume_ratio_vs_previous_5": 0.804,
+        "volume_ratio_vs_previous_5": 0.8754,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -161770,7 +161768,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.804,
+        "volume_ratio": 0.8754,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -161817,7 +161815,7 @@
         "change1_pct": -4.3,
         "change5_pct": -2.11,
         "change20_pct": 3.73,
-        "volume_ratio": 0.804,
+        "volume_ratio": 0.8754,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -188889,9 +188887,9 @@
         "low60": 5070.0,
         "position60_pct": 26.41,
         "low60_ratio": 1.1844,
-        "volume": 2556422.0,
+        "volume": 2584422.0,
         "volume5_previous_avg": 2271005.8,
-        "volume_ratio_vs_previous_5": 1.1257,
+        "volume_ratio_vs_previous_5": 1.138,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -188924,7 +188922,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.1257,
+        "volume_ratio": 1.138,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -188971,7 +188969,7 @@
         "change1_pct": 0.33,
         "change5_pct": -6.03,
         "change20_pct": -13.91,
-        "volume_ratio": 1.1257,
+        "volume_ratio": 1.138,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -219649,28 +219647,28 @@
       "market": "TPEX",
       "status": "complete",
       "latest_date": "2026-12-14",
-      "history_count": 223,
+      "history_count": 230,
       "metrics": {
         "price": 15.5,
-        "ma5": 16.06,
-        "ma20": 16.64,
-        "ma60": 18.44,
+        "ma5": 15.9,
+        "ma20": 16.12,
+        "ma60": 18.08,
         "price_above_ma20": false,
         "ma20_up": false,
         "price_above_ma20_and_ma20_up": false,
-        "ma20_ratio": 0.9314,
-        "bias20_pct": -6.86,
+        "ma20_ratio": 0.9617,
+        "bias20_pct": -3.83,
         "change1_pct": -3.12,
-        "change5_pct": 0.0,
-        "change20_pct": -13.89,
+        "change5_pct": -7.19,
+        "change20_pct": -3.12,
         "high60": 21.15,
         "low60": 15.3,
         "position60_pct": 3.42,
         "low60_ratio": 1.0131,
         "volume": 5000.0,
-        "volume5_previous_avg": 6000.0,
-        "volume_ratio_vs_previous_5": 0.8333,
-        "volume_signal": "量縮"
+        "volume5_previous_avg": 3400.0,
+        "volume_ratio_vs_previous_5": 1.4706,
+        "volume_signal": "正常"
       },
       "short_term": {
         "qualified": false,
@@ -219688,21 +219686,21 @@
         "technical_strength": "偏弱",
         "operation": "觀察",
         "direction": "中性",
-        "rsi": 39.77,
+        "rsi": 38.3,
         "macd": {
-          "macd": -0.6707,
-          "signal": -0.688,
-          "histogram": 0.0173,
+          "macd": -0.4798,
+          "signal": -0.5215,
+          "histogram": 0.0417,
           "golden_cross": false,
           "status": "complete"
         },
         "kd": {
-          "k": 39.77,
-          "d": 48.69,
+          "k": 31.84,
+          "d": 46.26,
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.8333,
+        "volume_ratio": 1.4706,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -219733,7 +219731,7 @@
         "ten_day_chip_used": true,
         "history_requirement": {
           "minimum": 60,
-          "actual": 223,
+          "actual": 230,
           "passed": true
         },
         "qualification_blocked": false,
@@ -219742,15 +219740,15 @@
       "dca": {
         "action": "積極買進",
         "level": 3,
-        "ma20_ratio": 0.9314,
+        "ma20_ratio": 0.9617,
         "low60_ratio": 1.0131,
-        "bias20_pct": -6.86,
+        "bias20_pct": -3.83,
         "position60_pct": 3.42,
         "change1_pct": -3.12,
-        "change5_pct": 0.0,
-        "change20_pct": -13.89,
-        "volume_ratio": 0.8333,
-        "volume_signal": "量縮",
+        "change5_pct": -7.19,
+        "change20_pct": -3.12,
+        "volume_ratio": 1.4706,
+        "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
         "chip_adjustment": "neutral",
@@ -254363,61 +254361,61 @@
       "name": "FULLHOME",
       "market": "TPEX",
       "status": "complete",
-      "latest_date": "2026-12-10",
-      "history_count": 223,
+      "latest_date": "2026-12-14",
+      "history_count": 230,
       "metrics": {
         "price": 21.0,
-        "ma5": 20.24,
-        "ma20": 19.54,
-        "ma60": 20.49,
+        "ma5": 20.56,
+        "ma20": 19.83,
+        "ma60": 20.32,
         "price_above_ma20": true,
         "ma20_up": true,
         "price_above_ma20_and_ma20_up": true,
-        "ma20_ratio": 1.0749,
-        "bias20_pct": 7.49,
-        "change1_pct": 5.53,
-        "change5_pct": 7.14,
-        "change20_pct": 11.11,
-        "high60": 22.65,
+        "ma20_ratio": 1.0593,
+        "bias20_pct": 5.93,
+        "change1_pct": 0.0,
+        "change5_pct": 5.53,
+        "change20_pct": 9.09,
+        "high60": 22.6,
         "low60": 18.4,
-        "position60_pct": 61.18,
+        "position60_pct": 61.9,
         "low60_ratio": 1.1413,
-        "volume": 25000.0,
-        "volume5_previous_avg": 3000.0,
-        "volume_ratio_vs_previous_5": 8.3333,
-        "volume_signal": "放量"
+        "volume": 0.0,
+        "volume5_previous_avg": 6200.0,
+        "volume_ratio_vs_previous_5": 0.0,
+        "volume_signal": "明顯量縮"
       },
       "short_term": {
         "qualified": false,
-        "score": 3,
-        "core_score": 3,
+        "score": 2,
+        "core_score": 2,
         "core_total": 5,
-        "core_pass_ratio": 0.6,
+        "core_pass_ratio": 0.4,
         "conditions": {
           "macd_golden_cross": false,
           "kd_golden_cross": false,
           "rsi_above_50": true,
-          "volume_ratio_gt_1_5": true,
+          "volume_ratio_gt_1_5": false,
           "price_above_ma20_and_ma20_up": true
         },
-        "technical_strength": "中性",
+        "technical_strength": "偏弱",
         "operation": "觀察",
         "direction": "中性",
-        "rsi": 56.82,
+        "rsi": 57.87,
         "macd": {
-          "macd": 0.0568,
-          "signal": -0.1415,
-          "histogram": 0.1983,
+          "macd": 0.2595,
+          "signal": 0.0771,
+          "histogram": 0.1824,
           "golden_cross": false,
           "status": "complete"
         },
         "kd": {
-          "k": 72.19,
-          "d": 66.39,
+          "k": 75.85,
+          "d": 74.16,
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 8.3333,
+        "volume_ratio": 0.0,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -254448,7 +254446,7 @@
         "ten_day_chip_used": true,
         "history_requirement": {
           "minimum": 60,
-          "actual": 223,
+          "actual": 230,
           "passed": true
         },
         "qualification_blocked": false,
@@ -254457,15 +254455,15 @@
       "dca": {
         "action": "暫停加碼",
         "level": 0,
-        "ma20_ratio": 1.0749,
+        "ma20_ratio": 1.0593,
         "low60_ratio": 1.1413,
-        "bias20_pct": 7.49,
-        "position60_pct": 61.18,
-        "change1_pct": 5.53,
-        "change5_pct": 7.14,
-        "change20_pct": 11.11,
-        "volume_ratio": 8.3333,
-        "volume_signal": "放量",
+        "bias20_pct": 5.93,
+        "position60_pct": 61.9,
+        "change1_pct": 0.0,
+        "change5_pct": 5.53,
+        "change20_pct": 9.09,
+        "volume_ratio": 0.0,
+        "volume_signal": "明顯量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
         "chip_adjustment": "neutral",
@@ -254479,7 +254477,8 @@
           "message": "無持倉成本資料"
         },
         "risk_flags": [
-          "60日高檔"
+          "60日高檔",
+          "成交量明顯萎縮"
         ],
         "main_force_1d": null,
         "main_force_5d": null,
@@ -267541,27 +267540,27 @@
       "market": "TPEX",
       "status": "complete",
       "latest_date": "2026-12-14",
-      "history_count": 223,
+      "history_count": 230,
       "metrics": {
         "price": 32.0,
-        "ma5": 31.99,
-        "ma20": 32.35,
-        "ma60": 35.49,
+        "ma5": 32.02,
+        "ma20": 32.26,
+        "ma60": 35.17,
         "price_above_ma20": false,
         "ma20_up": false,
         "price_above_ma20_and_ma20_up": false,
-        "ma20_ratio": 0.9891,
-        "bias20_pct": -1.09,
+        "ma20_ratio": 0.9919,
+        "bias20_pct": -0.81,
         "change1_pct": -0.47,
-        "change5_pct": 0.47,
-        "change20_pct": -7.78,
+        "change5_pct": 1.43,
+        "change20_pct": -2.59,
         "high60": 38.15,
         "low60": 31.55,
         "position60_pct": 6.82,
         "low60_ratio": 1.0143,
         "volume": 10000.0,
-        "volume5_previous_avg": 10000.0,
-        "volume_ratio_vs_previous_5": 1.0,
+        "volume5_previous_avg": 7400.0,
+        "volume_ratio_vs_previous_5": 1.3514,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -267580,21 +267579,21 @@
         "technical_strength": "偏弱",
         "operation": "觀察",
         "direction": "中性",
-        "rsi": 30.46,
+        "rsi": 32.43,
         "macd": {
-          "macd": -0.8646,
-          "signal": -1.0127,
-          "histogram": 0.1481,
+          "macd": -0.7358,
+          "signal": -0.8989,
+          "histogram": 0.1631,
           "golden_cross": false,
           "status": "complete"
         },
         "kd": {
-          "k": 34.73,
-          "d": 26.62,
+          "k": 36.31,
+          "d": 28.94,
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.0,
+        "volume_ratio": 1.3514,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -267625,7 +267624,7 @@
         "ten_day_chip_used": true,
         "history_requirement": {
           "minimum": 60,
-          "actual": 223,
+          "actual": 230,
           "passed": true
         },
         "qualification_blocked": false,
@@ -267634,14 +267633,14 @@
       "dca": {
         "action": "正常買進",
         "level": 2,
-        "ma20_ratio": 0.9891,
+        "ma20_ratio": 0.9919,
         "low60_ratio": 1.0143,
-        "bias20_pct": -1.09,
+        "bias20_pct": -0.81,
         "position60_pct": 6.82,
         "change1_pct": -0.47,
-        "change5_pct": 0.47,
-        "change20_pct": -7.78,
-        "volume_ratio": 1.0,
+        "change5_pct": 1.43,
+        "change20_pct": -2.59,
+        "volume_ratio": 1.3514,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -291919,10 +291918,10 @@
         "low60": 50.9,
         "position60_pct": 0.0,
         "low60_ratio": 1.0,
-        "volume": 3788284.0,
+        "volume": 4766284.0,
         "volume5_previous_avg": 4083541.8,
-        "volume_ratio_vs_previous_5": 0.9277,
-        "volume_signal": "量縮"
+        "volume_ratio_vs_previous_5": 1.1672,
+        "volume_signal": "正常"
       },
       "short_term": {
         "qualified": false,
@@ -291954,7 +291953,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.9277,
+        "volume_ratio": 1.1672,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -292001,8 +292000,8 @@
         "change1_pct": -1.55,
         "change5_pct": -13.29,
         "change20_pct": -24.82,
-        "volume_ratio": 0.9277,
-        "volume_signal": "量縮",
+        "volume_ratio": 1.1672,
+        "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
         "chip_adjustment": "neutral",
@@ -302441,9 +302440,9 @@
         "low60": 70.9,
         "position60_pct": 0.0,
         "low60_ratio": 1.0,
-        "volume": 19992339.0,
+        "volume": 20992339.0,
         "volume5_previous_avg": 15862416.6,
-        "volume_ratio_vs_previous_5": 1.2604,
+        "volume_ratio_vs_previous_5": 1.3234,
         "volume_signal": "正常"
       },
       "short_term": {
@@ -302476,7 +302475,7 @@
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 1.2604,
+        "volume_ratio": 1.3234,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -302523,7 +302522,7 @@
         "change1_pct": -3.01,
         "change5_pct": -16.78,
         "change20_pct": -20.87,
-        "volume_ratio": 1.2604,
+        "volume_ratio": 1.3234,
         "volume_signal": "正常",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
@@ -377509,27 +377508,27 @@
       "market": "TPEX",
       "status": "complete",
       "latest_date": "2026-12-14",
-      "history_count": 223,
+      "history_count": 229,
       "metrics": {
         "price": 9.96,
         "ma5": 10.08,
-        "ma20": 10.83,
-        "ma60": 12.17,
+        "ma20": 10.53,
+        "ma60": 12.0,
         "price_above_ma20": false,
         "ma20_up": false,
         "price_above_ma20_and_ma20_up": false,
-        "ma20_ratio": 0.9195,
-        "bias20_pct": -8.05,
+        "ma20_ratio": 0.9462,
+        "bias20_pct": -5.38,
         "change1_pct": -0.4,
-        "change5_pct": -6.48,
-        "change20_pct": -20.0,
+        "change5_pct": -2.35,
+        "change20_pct": -16.65,
         "high60": 13.2,
         "low60": 9.96,
         "position60_pct": 0.0,
         "low60_ratio": 1.0,
         "volume": 4000.0,
-        "volume5_previous_avg": 6400.0,
-        "volume_ratio_vs_previous_5": 0.625,
+        "volume5_previous_avg": 5400.0,
+        "volume_ratio_vs_previous_5": 0.7407,
         "volume_signal": "量縮"
       },
       "short_term": {
@@ -377548,21 +377547,21 @@
         "technical_strength": "偏弱",
         "operation": "觀察",
         "direction": "中性",
-        "rsi": 28.4,
+        "rsi": 26.54,
         "macd": {
-          "macd": -0.5962,
-          "signal": -0.5708,
-          "histogram": -0.0255,
+          "macd": -0.5082,
+          "signal": -0.5051,
+          "histogram": -0.0032,
           "golden_cross": false,
           "status": "complete"
         },
         "kd": {
-          "k": 17.53,
-          "d": 26.01,
+          "k": 17.71,
+          "d": 30.02,
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.625,
+        "volume_ratio": 0.7407,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -377593,7 +377592,7 @@
         "ten_day_chip_used": true,
         "history_requirement": {
           "minimum": 60,
-          "actual": 223,
+          "actual": 229,
           "passed": true
         },
         "qualification_blocked": false,
@@ -377602,14 +377601,14 @@
       "dca": {
         "action": "積極買進",
         "level": 3,
-        "ma20_ratio": 0.9195,
+        "ma20_ratio": 0.9462,
         "low60_ratio": 1.0,
-        "bias20_pct": -8.05,
+        "bias20_pct": -5.38,
         "position60_pct": 0.0,
         "change1_pct": -0.4,
-        "change5_pct": -6.48,
-        "change20_pct": -20.0,
-        "volume_ratio": 0.625,
+        "change5_pct": -2.35,
+        "change20_pct": -16.65,
+        "volume_ratio": 0.7407,
         "volume_signal": "量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
