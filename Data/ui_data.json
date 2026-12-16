@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-16T16:30:50.636096+00:00",
+  "generated_at": "2026-12-16T18:10:44.126012+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -119760,9 +119760,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 19.94,
+        "ma20": 19.76,
         "weekly_ma20": null,
-        "rsi": 35.24,
+        "rsi": 33.9,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
