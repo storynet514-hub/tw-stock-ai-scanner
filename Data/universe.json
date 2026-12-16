@@ -1,11 +1,11 @@
 {
   "version": "UNIVERSE-BUILD",
-  "generated_at": "2026-12-16T11:52:16.312968+08:00",
-  "universe_count": 2334,
-  "stock_count": 1957,
+  "generated_at": "2026-12-16T20:29:44.219368+08:00",
+  "universe_count": 2335,
+  "stock_count": 1958,
   "etf_count": 377,
   "market_count": {
-    "TWSE": 1314,
+    "TWSE": 1315,
     "TPEX": 1020
   },
   "source": {
@@ -38710,6 +38710,24 @@
       "isin": "TW0008054008",
       "official_type": "Stocks",
       "official_market": "TPEx LISTED",
+      "remarks": "",
+      "source": "TWSE_ISIN_MASTER"
+    },
+    "8058": {
+      "symbol": "8058",
+      "full_symbol": "8058.TW",
+      "name": "NYTEX",
+      "market": "TWSE",
+      "type": "STOCK",
+      "instrument_type": "STOCK",
+      "status": "active",
+      "listed_date": "2026/12/17",
+      "cfi_code": "ESVUFR",
+      "category": "STOCK",
+      "industry": "Other Electronic Industry",
+      "isin": "TW0008058009",
+      "official_type": "Stocks",
+      "official_market": "TWSE LISTED",
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },
