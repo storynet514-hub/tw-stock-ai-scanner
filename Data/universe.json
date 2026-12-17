@@ -1,12 +1,12 @@
 {
   "version": "UNIVERSE-BUILD",
-  "generated_at": "2026-12-17T15:21:28.249515+08:00",
-  "universe_count": 2335,
-  "stock_count": 1958,
-  "etf_count": 377,
+  "generated_at": "2026-12-17T21:37:25.533244+08:00",
+  "universe_count": 2340,
+  "stock_count": 1964,
+  "etf_count": 376,
   "market_count": {
-    "TWSE": 1315,
-    "TPEX": 1020
+    "TWSE": 1318,
+    "TPEX": 1022
   },
   "source": {
     "universe_master": "https://isin.twse.com.tw/isin/e_single_main.jsp",
@@ -6418,24 +6418,6 @@
       "isin": "TW00000986A1",
       "official_type": "ETF",
       "official_market": "TWSE LISTED",
-      "remarks": "",
-      "source": "TWSE_ISIN_MASTER"
-    },
-    "00986B": {
-      "symbol": "00986B",
-      "full_symbol": "00986B.TWO",
-      "name": "FT US BANKING BOND ETF",
-      "market": "TPEX",
-      "type": "ETF",
-      "instrument_type": "BOND",
-      "status": "active",
-      "listed_date": "2025/11/12",
-      "cfi_code": "CEOIBU",
-      "category": "BOND",
-      "industry": "",
-      "isin": "TW00000986B9",
-      "official_type": "ETF",
-      "official_market": "TPEx LISTED",
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },
@@ -24709,6 +24691,24 @@
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },
+    "4565": {
+      "symbol": "4565",
+      "full_symbol": "4565.TWO",
+      "name": "HONG-WEI",
+      "market": "TPEX",
+      "type": "STOCK",
+      "instrument_type": "STOCK",
+      "status": "active",
+      "listed_date": "2026/12/18",
+      "cfi_code": "ESVUFR",
+      "category": "STOCK",
+      "industry": "Electric Machinery",
+      "isin": "TW0004565007",
+      "official_type": "Stocks",
+      "official_market": "TPEx LISTED",
+      "remarks": "",
+      "source": "TWSE_ISIN_MASTER"
+    },
     "4566": {
       "symbol": "4566",
       "full_symbol": "4566.TW",
@@ -37957,6 +37957,24 @@
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },
+    "7801": {
+      "symbol": "7801",
+      "full_symbol": "7801.TWO",
+      "name": "ASUSTOR",
+      "market": "TPEX",
+      "type": "STOCK",
+      "instrument_type": "STOCK",
+      "status": "active",
+      "listed_date": "2026/12/18",
+      "cfi_code": "ESVUFR",
+      "category": "STOCK",
+      "industry": "Information Service Industry",
+      "isin": "TW0007801003",
+      "official_type": "Stocks",
+      "official_market": "TPEx LISTED",
+      "remarks": "",
+      "source": "TWSE_ISIN_MASTER"
+    },
     "7805": {
       "symbol": "7805",
       "full_symbol": "7805.TWO",
@@ -38209,6 +38227,24 @@
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },
+    "7843": {
+      "symbol": "7843",
+      "full_symbol": "7843.TW",
+      "name": "EMBESTOR",
+      "market": "TWSE",
+      "type": "STOCK",
+      "instrument_type": "STOCK",
+      "status": "active",
+      "listed_date": "2026/12/18",
+      "cfi_code": "ESVUFR",
+      "category": "STOCK",
+      "industry": "Semiconductor Industry",
+      "isin": "TW0007843005",
+      "official_type": "Stocks",
+      "official_market": "TWSE LISTED",
+      "remarks": "",
+      "source": "TWSE_ISIN_MASTER"
+    },
     "7848": {
       "symbol": "7848",
       "full_symbol": "7848.TWO",
@@ -38263,6 +38299,24 @@
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },
+    "7861": {
+      "symbol": "7861",
+      "full_symbol": "7861.TW",
+      "name": "BELLWETHER",
+      "market": "TWSE",
+      "type": "STOCK",
+      "instrument_type": "STOCK",
+      "status": "active",
+      "listed_date": "2026/12/18",
+      "cfi_code": "ESVUFR",
+      "category": "STOCK",
+      "industry": "Electronic Parts/Components",
+      "isin": "TW0007861007",
+      "official_type": "Stocks",
+      "official_market": "TWSE LISTED",
+      "remarks": "",
+      "source": "TWSE_ISIN_MASTER"
+    },
     "7867": {
       "symbol": "7867",
       "full_symbol": "7867.TW",
@@ -38299,6 +38353,24 @@
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },
+    "7872": {
+      "symbol": "7872",
+      "full_symbol": "7872.TWO",
+      "name": "GS",
+      "market": "TPEX",
+      "type": "STOCK",
+      "instrument_type": "STOCK",
+      "status": "active",
+      "listed_date": "2026/12/18",
+      "cfi_code": "ESVUFR",
+      "category": "STOCK",
+      "industry": "Semiconductor Industry",
+      "isin": "TW0007872004",
+      "official_type": "Stocks",
+      "official_market": "TPEx LISTED",
+      "remarks": "",
+      "source": "TWSE_ISIN_MASTER"
+    },
     "7889": {
       "symbol": "7889",
       "full_symbol": "7889.TWO",
@@ -38314,6 +38386,24 @@
       "isin": "TW0007889008",
       "official_type": "Stocks",
       "official_market": "TPEx LISTED",
+      "remarks": "",
+      "source": "TWSE_ISIN_MASTER"
+    },
+    "7901": {
+      "symbol": "7901",
+      "full_symbol": "7901.TW",
+      "name": "DA DA BROADBAND",
+      "market": "TWSE",
+      "type": "STOCK",
+      "instrument_type": "STOCK",
+      "status": "active",
+      "listed_date": "2026/12/18",
+      "cfi_code": "ESVUFR",
+      "category": "STOCK",
+      "industry": "Communications and Internet",
+      "isin": "TW0007901001",
+      "official_type": "Stocks",
+      "official_market": "TWSE LISTED",
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },

@@ -1,12 +1,12 @@
 {
   "schema_version": "prices-v14.0",
   "version": "PRICE-FETCH-V14.0",
-  "generated_at": "2026-12-17T17:32:33.110580+08:00",
-  "total_symbols": 2335,
-  "complete_count": 2299,
+  "generated_at": "2026-12-17T22:55:48.127098+08:00",
+  "total_symbols": 2340,
+  "complete_count": 2298,
   "partial_count": 22,
   "short_count": 13,
-  "not_started_count": 0,
+  "not_started_count": 6,
   "no_history_count": 1,
   "files": [
     "prices_001.json",
