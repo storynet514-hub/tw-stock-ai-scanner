@@ -1,6 +1,6 @@
 {
   "version": "UNIVERSE-CHIP-4.0",
-  "generated_at": "2026-12-18T20:14:24+08:00",
+  "generated_at": "2026-12-18T23:27:11+08:00",
   "latest_trade_date": "2026-12-18",
   "universe_count": 2340,
   "stock_count": 1963,
@@ -31,7 +31,7 @@
       "json_error": 0,
       "empty": 0,
       "schema_error": 6,
-      "records": 54019,
+      "records": 54022,
       "dates_with_records": 40,
       "last_error": null,
       "status": "schema_error",
@@ -104,16 +104,16 @@
     },
     "TPEX_VOLUME": {
       "requests": 20,
-      "success": 20,
-      "request_error": 0,
+      "success": 19,
+      "request_error": 1,
       "json_error": 0,
       "empty": 0,
-      "schema_error": 20,
+      "schema_error": 19,
       "records": 0,
       "dates_with_records": 0,
-      "last_error": null,
-      "status": "schema_error",
-      "request_success_rate": 1.0
+      "last_error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out.",
+      "status": "request_error",
+      "request_success_rate": 0.95
     },
     "TPEX_DAYTRADE": {
       "requests": 20,
