@@ -1,11 +1,11 @@
 {
   "version": "UNIVERSE-BUILD",
-  "generated_at": "2026-12-21T17:31:34.756997+08:00",
-  "universe_count": 2340,
-  "stock_count": 1963,
+  "generated_at": "2026-12-21T23:56:29.965627+08:00",
+  "universe_count": 2341,
+  "stock_count": 1964,
   "etf_count": 377,
   "market_count": {
-    "TWSE": 1318,
+    "TWSE": 1319,
     "TPEX": 1022
   },
   "source": {
@@ -38368,6 +38368,24 @@
       "isin": "TW0007872004",
       "official_type": "Stocks",
       "official_market": "TPEx LISTED",
+      "remarks": "",
+      "source": "TWSE_ISIN_MASTER"
+    },
+    "7874": {
+      "symbol": "7874",
+      "full_symbol": "7874.TW",
+      "name": "NPIC-KY",
+      "market": "TWSE",
+      "type": "STOCK",
+      "instrument_type": "STOCK",
+      "status": "active",
+      "listed_date": "2026/12/22",
+      "cfi_code": "ESVUFR",
+      "category": "STOCK",
+      "industry": "Others",
+      "isin": "KYG6S85T1040",
+      "official_type": "Stocks",
+      "official_market": "TWSE LISTED",
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },
