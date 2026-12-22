@@ -1,6 +1,6 @@
 {
   "version": "UNIVERSE-CHIP-4.0",
-  "generated_at": "2026-12-22T22:47:29+08:00",
+  "generated_at": "2026-12-23T01:31:36+08:00",
   "latest_trade_date": "2026-12-22",
   "universe_count": 2342,
   "stock_count": 1964,
@@ -25,12 +25,12 @@
   },
   "source_status": {
     "TWSE_T86": {
-      "requests": 48,
-      "success": 48,
+      "requests": 49,
+      "success": 49,
       "request_error": 0,
       "json_error": 0,
       "empty": 0,
-      "schema_error": 8,
+      "schema_error": 9,
       "records": 53958,
       "dates_with_records": 40,
       "last_error": null,
@@ -38,11 +38,11 @@
       "request_success_rate": 1.0
     },
     "TPEX_3INSTI": {
-      "requests": 48,
-      "success": 48,
+      "requests": 49,
+      "success": 49,
       "request_error": 0,
       "json_error": 0,
-      "empty": 8,
+      "empty": 9,
       "schema_error": 0,
       "records": 35418,
       "dates_with_records": 40,
@@ -104,16 +104,16 @@
     },
     "TPEX_VOLUME": {
       "requests": 20,
-      "success": 19,
-      "request_error": 1,
+      "success": 20,
+      "request_error": 0,
       "json_error": 0,
       "empty": 0,
-      "schema_error": 19,
+      "schema_error": 20,
       "records": 0,
       "dates_with_records": 0,
-      "last_error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out. (read timeout=30)",
-      "status": "request_error",
-      "request_success_rate": 0.95
+      "last_error": null,
+      "status": "schema_error",
+      "request_success_rate": 1.0
     },
     "TPEX_DAYTRADE": {
       "requests": 20,

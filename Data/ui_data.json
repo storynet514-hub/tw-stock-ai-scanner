@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-22T16:02:56.327199+00:00",
+  "generated_at": "2026-12-22T18:24:54.785480+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -12259,9 +12259,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 27.18,
+        "ma20": 27.14,
         "weekly_ma20": null,
-        "rsi": 44.52,
+        "rsi": 41.45,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -133209,9 +133209,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 2.66,
+        "ma20": 2.69,
         "weekly_ma20": null,
-        "rsi": 36.43,
+        "rsi": 34.84,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
