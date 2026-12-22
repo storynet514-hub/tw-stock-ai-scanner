@@ -1,7 +1,7 @@
 {
   "schema_version": "weekly-ma20-scan-v1.0",
   "scan_date": "2026-12-22",
-  "generated_at": "2026-12-22T10:30:47.579058+00:00",
+  "generated_at": "2026-12-22T13:51:34.974729+00:00",
   "market_scope": [
     "TWSE",
     "TPEX"
@@ -11,11 +11,11 @@
   "partial_week_policy": "Monday-Thursday current week excluded; Friday current week included",
   "price_source": "Data/prices/manifest.json",
   "universe_count": 1964,
-  "passed_count": 354,
+  "passed_count": 355,
   "excluded_counts": {
     "below_or_equal_weekly_ma20": 1527,
     "not_traded_on_scan_date": 53,
-    "insufficient_weekly_history": 30
+    "insufficient_weekly_history": 29
   },
   "candidates": [
     {
@@ -2186,6 +2186,18 @@
       "close": 45.6,
       "weekly_ma20": 43.0675,
       "distance_pct": 5.88,
+      "weekly_bars": 20,
+      "ma_start_date": "2026-08-07",
+      "last_completed_week_date": "2026-12-18"
+    },
+    {
+      "symbol": "3054",
+      "name": "LIWANLI",
+      "market": "TWSE",
+      "close_date": "2026-12-22",
+      "close": 60.0,
+      "weekly_ma20": 56.6825,
+      "distance_pct": 5.85,
       "weekly_bars": 20,
       "ma_start_date": "2026-08-07",
       "last_completed_week_date": "2026-12-18"
