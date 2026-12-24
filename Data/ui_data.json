@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-24T15:42:57.568416+00:00",
+  "generated_at": "2026-12-24T16:54:27.463458+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -2465,7 +2465,7 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 8.03,
+        "ma20": 8.12,
         "weekly_ma20": null,
         "rsi": 66.2,
         "kd_k": null,
@@ -3350,7 +3350,7 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 3.03,
+        "ma20": 2.99,
         "weekly_ma20": null,
         "rsi": 27.01,
         "kd_k": null,
@@ -39694,9 +39694,9 @@
       "strength": "中性",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 29.87,
+        "ma20": 30.45,
         "weekly_ma20": null,
-        "rsi": 55.4,
+        "rsi": 56.24,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -102879,11 +102879,11 @@
       "industry": "Digital and Cloud Services",
       "price": 13.15,
       "change": null,
-      "change_pct": -0.0,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 14.24,
+        "ma20": 13.63,
         "weekly_ma20": null,
         "rsi": 36.6,
         "kd_k": null,
@@ -138223,17 +138223,17 @@
       "industry": "Sports and Leisure",
       "price": 38.25,
       "change": null,
-      "change_pct": 3.38,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 38.07,
+        "ma20": 37.81,
         "weekly_ma20": null,
-        "rsi": 49.73,
+        "rsi": 50.18,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 1000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
