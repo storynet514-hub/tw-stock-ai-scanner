@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-24T16:54:27.463458+00:00",
+  "generated_at": "2026-12-25T08:58:11.984876+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -9,9 +9,9 @@
     "latest_trading_date": "2026-12-24",
     "index": {
       "name": "發行量加權股價指數",
-      "value": 37271.13,
-      "change": -1396.36,
-      "change_pct": -3.61
+      "value": 38040.02,
+      "change": 768.89,
+      "change_pct": 2.06
     },
     "sentiment": {
       "level": "震盪",
@@ -25,9 +25,9 @@
     "holdings": false,
     "index": {
       "name": "發行量加權股價指數",
-      "value": 37271.13,
-      "change": -1396.36,
-      "change_pct": -3.61
+      "value": 38040.02,
+      "change": 768.89,
+      "change_pct": 2.06
     },
     "sentiment": {
       "level": "震盪",
@@ -40,9 +40,9 @@
     "latest_trading_date": "2026-12-24",
     "market_index": {
       "name": "發行量加權股價指數",
-      "value": 37271.13,
-      "change": -1396.36,
-      "change_pct": -3.61
+      "value": 38040.02,
+      "change": 768.89,
+      "change_pct": 2.06
     },
     "capital_inflow_industries": [
       {
@@ -73845,7 +73845,7 @@
     },
     "3708": {
       "symbol": "3708",
-      "name": "上緯控股",
+      "name": "上緯投控",
       "market": "TWSE",
       "instrument_type": "stock",
       "industry": "Green Energy and Environmental Services",
