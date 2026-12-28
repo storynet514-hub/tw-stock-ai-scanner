@@ -1,7 +1,7 @@
 {
   "schema_version": "weekly-ma20-scan-v1.0",
   "scan_date": "2026-12-28",
-  "generated_at": "2026-12-28T10:45:13.400637+00:00",
+  "generated_at": "2026-12-28T14:45:51.338916+00:00",
   "market_scope": [
     "TWSE",
     "TPEX"
@@ -10,12 +10,13 @@
   "calculation": "20-period arithmetic mean of completed weekly closes",
   "partial_week_policy": "Monday-Thursday current week excluded; Friday current week included",
   "price_source": "Data/prices/manifest.json",
-  "universe_count": 1964,
+  "universe_count": 1967,
   "passed_count": 329,
   "excluded_counts": {
     "below_or_equal_weekly_ma20": 1565,
     "not_traded_on_scan_date": 43,
-    "insufficient_weekly_history": 27
+    "insufficient_weekly_history": 27,
+    "no_valid_daily_prices": 3
   },
   "candidates": [
     {

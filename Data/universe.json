@@ -1,12 +1,12 @@
 {
   "version": "UNIVERSE-BUILD",
-  "generated_at": "2026-12-28T16:14:10.143751+08:00",
-  "universe_count": 2342,
-  "stock_count": 1964,
+  "generated_at": "2026-12-28T20:37:35.421829+08:00",
+  "universe_count": 2345,
+  "stock_count": 1967,
   "etf_count": 378,
   "market_count": {
     "TWSE": 1320,
-    "TPEX": 1022
+    "TPEX": 1025
   },
   "source": {
     "universe_master": "https://isin.twse.com.tw/isin/e_single_main.jsp",
@@ -33799,6 +33799,24 @@
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },
+    "6599": {
+      "symbol": "6599",
+      "full_symbol": "6599.TWO",
+      "name": "POINDUS",
+      "market": "TPEX",
+      "type": "STOCK",
+      "instrument_type": "STOCK",
+      "status": "active",
+      "listed_date": "2026/12/29",
+      "cfi_code": "ESVUFR",
+      "category": "STOCK",
+      "industry": "Computer and Peripheral Equipm",
+      "isin": "TW0006599004",
+      "official_type": "Stocks",
+      "official_market": "TPEx LISTED",
+      "remarks": "",
+      "source": "TWSE_ISIN_MASTER"
+    },
     "6603": {
       "symbol": "6603",
       "full_symbol": "6603.TWO",
@@ -37687,6 +37705,24 @@
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },
+    "7762": {
+      "symbol": "7762",
+      "full_symbol": "7762.TWO",
+      "name": "PET PHARM BIO",
+      "market": "TPEX",
+      "type": "STOCK",
+      "instrument_type": "STOCK",
+      "status": "active",
+      "listed_date": "2026/12/29",
+      "cfi_code": "ESVUFR",
+      "category": "STOCK",
+      "industry": "Biotechnology and Medical Care",
+      "isin": "TW0007762007",
+      "official_type": "Stocks",
+      "official_market": "TPEx LISTED",
+      "remarks": "",
+      "source": "TWSE_ISIN_MASTER"
+    },
     "7765": {
       "symbol": "7765",
       "full_symbol": "7765.TW",
@@ -38404,6 +38440,24 @@
       "isin": "KYG6S85T1040",
       "official_type": "Stocks",
       "official_market": "TWSE LISTED",
+      "remarks": "",
+      "source": "TWSE_ISIN_MASTER"
+    },
+    "7881": {
+      "symbol": "7881",
+      "full_symbol": "7881.TWO",
+      "name": "EYECARE",
+      "market": "TPEX",
+      "type": "STOCK",
+      "instrument_type": "STOCK",
+      "status": "active",
+      "listed_date": "2026/12/29",
+      "cfi_code": "ESVUFR",
+      "category": "STOCK",
+      "industry": "Biotechnology and Medical Care",
+      "isin": "TW0007881005",
+      "official_type": "Stocks",
+      "official_market": "TPEx LISTED",
       "remarks": "",
       "source": "TWSE_ISIN_MASTER"
     },
