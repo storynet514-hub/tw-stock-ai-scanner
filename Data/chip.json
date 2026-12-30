@@ -1,6 +1,6 @@
 {
   "version": "UNIVERSE-CHIP-4.0",
-  "generated_at": "2026-12-30T19:51:01+08:00",
+  "generated_at": "2026-12-30T23:00:14+08:00",
   "latest_trade_date": "2026-12-30",
   "universe_count": 2344,
   "stock_count": 1966,
@@ -31,7 +31,7 @@
       "json_error": 0,
       "empty": 0,
       "schema_error": 9,
-      "records": 53614,
+      "records": 53622,
       "dates_with_records": 40,
       "last_error": null,
       "status": "schema_error",
@@ -3305,12 +3305,12 @@
       "latest_trade_date": "2026-12-30",
       "institutional": {
         "date": "2026-12-30",
-        "foreign_net": null,
-        "trust_net": null,
-        "dealer_net": null,
-        "total_net": null,
+        "foreign_net": 0.0,
+        "trust_net": 0.0,
+        "dealer_net": 0.0,
+        "total_net": 0.0,
         "5d": {
-          "trading_days": 0,
+          "trading_days": 1,
           "dates": [
             "2026-12-30",
             "2026-12-29",
@@ -3324,7 +3324,7 @@
           "total_net": null
         },
         "20d": {
-          "trading_days": 0,
+          "trading_days": 1,
           "dates": [
             "2026-12-30",
             "2026-12-29",
@@ -3366,7 +3366,7 @@
         "day_trade_volume": null
       },
       "data_quality": {
-        "current_institutional": false,
+        "current_institutional": true,
         "institutional_5d": false,
         "institutional_20d": false,
         "margin": false,
@@ -3879,12 +3879,12 @@
       "latest_trade_date": "2026-12-30",
       "institutional": {
         "date": "2026-12-30",
-        "foreign_net": null,
-        "trust_net": null,
-        "dealer_net": null,
-        "total_net": null,
+        "foreign_net": 0.0,
+        "trust_net": 0.0,
+        "dealer_net": 0.0,
+        "total_net": 0.0,
         "5d": {
-          "trading_days": 4,
+          "trading_days": 5,
           "dates": [
             "2026-12-30",
             "2026-12-29",
@@ -3892,13 +3892,13 @@
             "2026-12-24",
             "2026-12-23"
           ],
-          "foreign_net": null,
-          "trust_net": null,
-          "dealer_net": null,
-          "total_net": null
+          "foreign_net": 0.0,
+          "trust_net": 0.0,
+          "dealer_net": 0.0,
+          "total_net": 0.0
         },
         "20d": {
-          "trading_days": 19,
+          "trading_days": 20,
           "dates": [
             "2026-12-30",
             "2026-12-29",
@@ -3921,10 +3921,10 @@
             "2026-12-03",
             "2026-12-02"
           ],
-          "foreign_net": null,
-          "trust_net": null,
-          "dealer_net": null,
-          "total_net": null
+          "foreign_net": 0.0,
+          "trust_net": 0.0,
+          "dealer_net": 0.0,
+          "total_net": 0.0
         }
       },
       "margin": {
@@ -3940,9 +3940,9 @@
         "day_trade_volume": null
       },
       "data_quality": {
-        "current_institutional": false,
-        "institutional_5d": false,
-        "institutional_20d": false,
+        "current_institutional": true,
+        "institutional_5d": true,
+        "institutional_20d": true,
         "margin": false,
         "volume": true,
         "day_trade": false,
@@ -5601,12 +5601,12 @@
       "latest_trade_date": "2026-12-30",
       "institutional": {
         "date": "2026-12-30",
-        "foreign_net": null,
-        "trust_net": null,
-        "dealer_net": null,
-        "total_net": null,
+        "foreign_net": 0.0,
+        "trust_net": 0.0,
+        "dealer_net": 0.0,
+        "total_net": 0.0,
         "5d": {
-          "trading_days": 4,
+          "trading_days": 5,
           "dates": [
             "2026-12-30",
             "2026-12-29",
@@ -5614,13 +5614,13 @@
             "2026-12-24",
             "2026-12-23"
           ],
-          "foreign_net": null,
-          "trust_net": null,
-          "dealer_net": null,
-          "total_net": null
+          "foreign_net": 0.0,
+          "trust_net": 0.0,
+          "dealer_net": 0.0,
+          "total_net": 0.0
         },
         "20d": {
-          "trading_days": 19,
+          "trading_days": 20,
           "dates": [
             "2026-12-30",
             "2026-12-29",
@@ -5643,10 +5643,10 @@
             "2026-12-03",
             "2026-12-02"
           ],
-          "foreign_net": null,
-          "trust_net": null,
-          "dealer_net": null,
-          "total_net": null
+          "foreign_net": 0.0,
+          "trust_net": 0.0,
+          "dealer_net": 0.0,
+          "total_net": 0.0
         }
       },
       "margin": {
@@ -5662,9 +5662,9 @@
         "day_trade_volume": null
       },
       "data_quality": {
-        "current_institutional": false,
-        "institutional_5d": false,
-        "institutional_20d": false,
+        "current_institutional": true,
+        "institutional_5d": true,
+        "institutional_20d": true,
         "margin": false,
         "volume": true,
         "day_trade": false,
@@ -6339,12 +6339,12 @@
       "latest_trade_date": "2026-12-30",
       "institutional": {
         "date": "2026-12-30",
-        "foreign_net": null,
-        "trust_net": null,
-        "dealer_net": null,
-        "total_net": null,
+        "foreign_net": 0.0,
+        "trust_net": 0.0,
+        "dealer_net": 0.0,
+        "total_net": 0.0,
         "5d": {
-          "trading_days": 4,
+          "trading_days": 5,
           "dates": [
             "2026-12-30",
             "2026-12-29",
@@ -6352,13 +6352,13 @@
             "2026-12-24",
             "2026-12-23"
           ],
-          "foreign_net": null,
-          "trust_net": null,
-          "dealer_net": null,
-          "total_net": null
+          "foreign_net": 0.0,
+          "trust_net": 0.0,
+          "dealer_net": 0.0,
+          "total_net": 0.0
         },
         "20d": {
-          "trading_days": 19,
+          "trading_days": 20,
           "dates": [
             "2026-12-30",
             "2026-12-29",
@@ -6381,10 +6381,10 @@
             "2026-12-03",
             "2026-12-02"
           ],
-          "foreign_net": null,
-          "trust_net": null,
-          "dealer_net": null,
-          "total_net": null
+          "foreign_net": 0.0,
+          "trust_net": 0.0,
+          "dealer_net": 0.0,
+          "total_net": 0.0
         }
       },
       "margin": {
@@ -6400,9 +6400,9 @@
         "day_trade_volume": null
       },
       "data_quality": {
-        "current_institutional": false,
-        "institutional_5d": false,
-        "institutional_20d": false,
+        "current_institutional": true,
+        "institutional_5d": true,
+        "institutional_20d": true,
         "margin": false,
         "volume": true,
         "day_trade": false,
@@ -40601,9 +40601,9 @@
       "institutional": {
         "date": "2026-12-30",
         "foreign_net": -220577.0,
-        "trust_net": 20000.0,
+        "trust_net": 26990.0,
         "dealer_net": -164936.0,
-        "total_net": -365513.0,
+        "total_net": -358523.0,
         "5d": {
           "trading_days": 5,
           "dates": [
@@ -40614,9 +40614,9 @@
             "2026-12-23"
           ],
           "foreign_net": 85103.0,
-          "trust_net": 1074849.0,
+          "trust_net": 1081839.0,
           "dealer_net": 104922.0,
-          "total_net": 1264874.0
+          "total_net": 1271864.0
         },
         "20d": {
           "trading_days": 20,
@@ -40643,9 +40643,9 @@
             "2026-12-02"
           ],
           "foreign_net": -338586.0,
-          "trust_net": 3356536.0,
+          "trust_net": 3363526.0,
           "dealer_net": 194013.0,
-          "total_net": 3211963.0
+          "total_net": 3218953.0
         }
       },
       "margin": {
@@ -42323,9 +42323,9 @@
       "institutional": {
         "date": "2026-12-30",
         "foreign_net": -10026.0,
-        "trust_net": 17000.0,
+        "trust_net": -105000.0,
         "dealer_net": 3508.0,
-        "total_net": 10482.0,
+        "total_net": -111518.0,
         "5d": {
           "trading_days": 5,
           "dates": [
@@ -42336,9 +42336,9 @@
             "2026-12-23"
           ],
           "foreign_net": 1171385.0,
-          "trust_net": -834400.0,
+          "trust_net": -956400.0,
           "dealer_net": 24935.0,
-          "total_net": 361920.0
+          "total_net": 239920.0
         },
         "20d": {
           "trading_days": 20,
@@ -42365,9 +42365,9 @@
             "2026-12-02"
           ],
           "foreign_net": -449397.0,
-          "trust_net": -469166.0,
+          "trust_net": -591166.0,
           "dealer_net": 23650.0,
-          "total_net": -894913.0
+          "total_net": -1016913.0
         }
       },
       "margin": {
@@ -59583,9 +59583,9 @@
       "institutional": {
         "date": "2026-12-30",
         "foreign_net": 822586.0,
-        "trust_net": -888000.0,
+        "trust_net": -468000.0,
         "dealer_net": 27595.0,
-        "total_net": -37819.0,
+        "total_net": 382181.0,
         "5d": {
           "trading_days": 5,
           "dates": [
@@ -59596,9 +59596,9 @@
             "2026-12-23"
           ],
           "foreign_net": 6363673.0,
-          "trust_net": -3476622.0,
+          "trust_net": -3056622.0,
           "dealer_net": 334021.0,
-          "total_net": 3221072.0
+          "total_net": 3641072.0
         },
         "20d": {
           "trading_days": 20,
@@ -59625,9 +59625,9 @@
             "2026-12-02"
           ],
           "foreign_net": 27573910.0,
-          "trust_net": -21643488.0,
+          "trust_net": -21223488.0,
           "dealer_net": 1185744.0,
-          "total_net": 7116166.0
+          "total_net": 7536166.0
         }
       },
       "margin": {
@@ -77860,9 +77860,9 @@
       "institutional": {
         "date": "2026-12-30",
         "foreign_net": -777020.0,
-        "trust_net": 1771786.0,
+        "trust_net": 1322786.0,
         "dealer_net": -136379.0,
-        "total_net": 858387.0,
+        "total_net": 409387.0,
         "5d": {
           "trading_days": 5,
           "dates": [
@@ -77873,9 +77873,9 @@
             "2026-12-23"
           ],
           "foreign_net": -3820474.0,
-          "trust_net": 11222311.0,
+          "trust_net": 10773311.0,
           "dealer_net": 142064.0,
-          "total_net": 7543901.0
+          "total_net": 7094901.0
         },
         "20d": {
           "trading_days": 20,
@@ -77902,9 +77902,9 @@
             "2026-12-02"
           ],
           "foreign_net": -8358012.0,
-          "trust_net": 22335328.0,
+          "trust_net": 21886328.0,
           "dealer_net": 1317895.0,
-          "total_net": 15295211.0
+          "total_net": 14846211.0
         }
       },
       "margin": {
@@ -122792,9 +122792,9 @@
       "institutional": {
         "date": "2026-12-30",
         "foreign_net": -90867.0,
-        "trust_net": 0.0,
+        "trust_net": -5500.0,
         "dealer_net": -8037.0,
-        "total_net": -98904.0,
+        "total_net": -104404.0,
         "5d": {
           "trading_days": 5,
           "dates": [
@@ -122805,9 +122805,9 @@
             "2026-12-23"
           ],
           "foreign_net": -1280389.0,
-          "trust_net": 868700.0,
+          "trust_net": 863200.0,
           "dealer_net": -10928.0,
-          "total_net": -422617.0
+          "total_net": -428117.0
         },
         "20d": {
           "trading_days": 20,
@@ -122834,9 +122834,9 @@
             "2026-12-02"
           ],
           "foreign_net": -1871261.0,
-          "trust_net": 1620000.0,
+          "trust_net": 1614500.0,
           "dealer_net": -14858.0,
-          "total_net": -266119.0
+          "total_net": -271619.0
         }
       },
       "margin": {
@@ -139940,9 +139940,9 @@
       "institutional": {
         "date": "2026-12-30",
         "foreign_net": -29237.0,
-        "trust_net": -20696.0,
+        "trust_net": -56696.0,
         "dealer_net": -22975.0,
-        "total_net": -72908.0,
+        "total_net": -108908.0,
         "5d": {
           "trading_days": 5,
           "dates": [
@@ -139953,9 +139953,9 @@
             "2026-12-23"
           ],
           "foreign_net": 578255.0,
-          "trust_net": -209410.0,
+          "trust_net": -245410.0,
           "dealer_net": 2226.0,
-          "total_net": 371071.0
+          "total_net": 335071.0
         },
         "20d": {
           "trading_days": 20,
@@ -139982,9 +139982,9 @@
             "2026-12-02"
           ],
           "foreign_net": 932711.0,
-          "trust_net": -792438.0,
+          "trust_net": -828438.0,
           "dealer_net": 2531.0,
-          "total_net": 142804.0
+          "total_net": 106804.0
         }
       },
       "margin": {
@@ -144339,9 +144339,9 @@
       "institutional": {
         "date": "2026-12-30",
         "foreign_net": 261994.0,
-        "trust_net": 1000.0,
+        "trust_net": 874000.0,
         "dealer_net": -44329.0,
-        "total_net": 218665.0,
+        "total_net": 1091665.0,
         "5d": {
           "trading_days": 5,
           "dates": [
@@ -144352,9 +144352,9 @@
             "2026-12-23"
           ],
           "foreign_net": 2379293.0,
-          "trust_net": 2624000.0,
+          "trust_net": 3497000.0,
           "dealer_net": 1092.0,
-          "total_net": 5004385.0
+          "total_net": 5877385.0
         },
         "20d": {
           "trading_days": 20,
@@ -144381,9 +144381,9 @@
             "2026-12-02"
           ],
           "foreign_net": 315183.0,
-          "trust_net": 2625000.0,
+          "trust_net": 3498000.0,
           "dealer_net": 144922.0,
-          "total_net": 3085105.0
+          "total_net": 3958105.0
         }
       },
       "margin": {
@@ -167429,9 +167429,9 @@
       "institutional": {
         "date": "2026-12-30",
         "foreign_net": -49288.0,
-        "trust_net": 0.0,
+        "trust_net": 39000.0,
         "dealer_net": -34694.0,
-        "total_net": -83982.0,
+        "total_net": -44982.0,
         "5d": {
           "trading_days": 5,
           "dates": [
@@ -167442,9 +167442,9 @@
             "2026-12-23"
           ],
           "foreign_net": 712.0,
-          "trust_net": 0.0,
+          "trust_net": 39000.0,
           "dealer_net": 17763.0,
-          "total_net": 18475.0
+          "total_net": 57475.0
         },
         "20d": {
           "trading_days": 20,
@@ -167471,9 +167471,9 @@
             "2026-12-02"
           ],
           "foreign_net": 220832.0,
-          "trust_net": 608000.0,
+          "trust_net": 647000.0,
           "dealer_net": 283977.0,
-          "total_net": 1112809.0
+          "total_net": 1151809.0
         }
       },
       "margin": {
@@ -173600,9 +173600,9 @@
       "institutional": {
         "date": "2026-12-30",
         "foreign_net": -1039690.0,
-        "trust_net": -468486.0,
+        "trust_net": -450486.0,
         "dealer_net": 472515.0,
-        "total_net": -1035661.0,
+        "total_net": -1017661.0,
         "5d": {
           "trading_days": 5,
           "dates": [
@@ -173613,9 +173613,9 @@
             "2026-12-23"
           ],
           "foreign_net": 5681021.0,
-          "trust_net": -4264006.0,
+          "trust_net": -4246006.0,
           "dealer_net": 438073.0,
-          "total_net": 1855088.0
+          "total_net": 1873088.0
         },
         "20d": {
           "trading_days": 20,
@@ -173642,9 +173642,9 @@
             "2026-12-02"
           ],
           "foreign_net": 26099400.0,
-          "trust_net": -28118218.0,
+          "trust_net": -28100218.0,
           "dealer_net": 1309972.0,
-          "total_net": -708846.0
+          "total_net": -690846.0
         }
       },
       "margin": {
