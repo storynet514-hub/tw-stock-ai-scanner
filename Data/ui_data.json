@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-30T16:10:55.173934+00:00",
+  "generated_at": "2026-12-30T17:15:05.087261+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -4560,17 +4560,17 @@
       "industry": "未分類",
       "price": 9.93,
       "change": null,
-      "change_pct": 1.12,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 10.05,
+        "ma20": 10.04,
         "weekly_ma20": null,
-        "rsi": 49.28,
+        "rsi": 48.78,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 713000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -28396,17 +28396,17 @@
       "industry": "Textile",
       "price": 22.85,
       "change": null,
-      "change_pct": 2.47,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 23.96,
+        "ma20": 23.83,
         "weekly_ma20": null,
-        "rsi": 42.13,
+        "rsi": 41.74,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 3000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -55891,12 +55891,12 @@
       "price": 15.0,
       "change": null,
       "change_pct": 1.01,
-      "strength": "中性",
+      "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 15.41,
+        "ma20": 15.35,
         "weekly_ma20": null,
-        "rsi": 42.01,
+        "rsi": 42.16,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -77664,17 +77664,17 @@
       "industry": "Plastic",
       "price": 15.25,
       "change": null,
-      "change_pct": 8.93,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 13.07,
+        "ma20": 13.29,
         "weekly_ma20": null,
-        "rsi": 57.8,
+        "rsi": 59.31,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 2000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -78022,9 +78022,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 16.04,
+        "ma20": 15.74,
         "weekly_ma20": null,
-        "rsi": 41.62,
+        "rsi": 43.77,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -79733,9 +79733,9 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 24.27,
+        "ma20": 24.06,
         "weekly_ma20": null,
-        "rsi": 36.08,
+        "rsi": 35.45,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
@@ -89766,13 +89766,13 @@
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 6.75,
+        "ma20": 6.83,
         "weekly_ma20": null,
-        "rsi": 46.77,
+        "rsi": 46.92,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 1000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -90529,17 +90529,17 @@
       "industry": "Others",
       "price": 19.2,
       "change": null,
-      "change_pct": -0.26,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 19.95,
+        "ma20": 20.36,
         "weekly_ma20": null,
-        "rsi": 43.99,
+        "rsi": 39.06,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 2000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
@@ -103214,17 +103214,17 @@
       "industry": "Biotechnology and Medical Care",
       "price": 31.85,
       "change": null,
-      "change_pct": -0.16,
+      "change_pct": 0.0,
       "strength": "弱勢",
       "recommendation": "續抱觀察",
       "technical": {
-        "ma20": 32.55,
+        "ma20": 32.36,
         "weekly_ma20": null,
-        "rsi": 44.53,
+        "rsi": 44.43,
         "kd_k": null,
         "kd_d": null,
         "macd": null,
-        "volume": 2000.0
+        "volume": 0.0
       },
       "entry_timing": {
         "status": "observe",
