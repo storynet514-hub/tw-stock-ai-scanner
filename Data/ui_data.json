@@ -1,6 +1,6 @@
 {
   "schema_version": "UI-DATA-3.1",
-  "generated_at": "2026-12-30T10:40:17.718068+00:00",
+  "generated_at": "2026-12-30T12:37:03.231793+00:00",
   "status": "ok",
   "market": {
     "name": "台股市場",
@@ -112987,65 +112987,6 @@
         "foreign_net_1d": 319359.0,
         "trust_net_1d": 0.0,
         "dealer_net_1d": -7160.0
-      },
-      "backend": {
-        "status": "ok",
-        "latest_date": "2026-12-30"
-      },
-      "holding": {
-        "shares": null,
-        "average_cost": null,
-        "market_value": null,
-        "profit": null,
-        "return_pct": null
-      }
-    },
-    "6674": {
-      "symbol": "6674",
-      "name": "鋐寶科技",
-      "market": "TWSE",
-      "instrument_type": "stock",
-      "industry": "Communications and Internet",
-      "price": 18.4,
-      "change": null,
-      "change_pct": -0.27,
-      "strength": "弱勢",
-      "recommendation": "續抱觀察",
-      "technical": {
-        "ma20": 18.39,
-        "weekly_ma20": null,
-        "rsi": 54.93,
-        "kd_k": null,
-        "kd_d": null,
-        "macd": null,
-        "volume": 11000.0
-      },
-      "entry_timing": {
-        "status": "observe",
-        "preferred": "observe",
-        "price_position": "資料不足",
-        "current_price": null,
-        "ma20": null,
-        "pullback_zone": null,
-        "message": "目前未達強勢股條件"
-      },
-      "trade_plan": {
-        "entry_low": null,
-        "entry_high": null,
-        "weekly_ma20": null,
-        "stop_loss": null,
-        "target_price": null,
-        "risk_reward": null,
-        "status": "資料不足"
-      },
-      "chip": {
-        "date": "2026-12-30",
-        "institutional_net_1d": null,
-        "institutional_net_5d": null,
-        "institutional_net_20d": null,
-        "foreign_net_1d": null,
-        "trust_net_1d": null,
-        "dealer_net_1d": null
       },
       "backend": {
         "status": "ok",

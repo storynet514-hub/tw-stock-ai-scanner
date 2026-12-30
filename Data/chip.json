@@ -1,12 +1,12 @@
 {
   "version": "UNIVERSE-CHIP-4.0",
-  "generated_at": "2026-12-30T18:06:42+08:00",
+  "generated_at": "2026-12-30T19:51:01+08:00",
   "latest_trade_date": "2026-12-30",
-  "universe_count": 2345,
-  "stock_count": 1967,
+  "universe_count": 2344,
+  "stock_count": 1966,
   "etf_count": 378,
   "valid_count": 2175,
-  "invalid_count": 170,
+  "invalid_count": 169,
   "source_policy": "official_only",
   "universe_source": "Data/universe.json",
   "sources": {
@@ -104,16 +104,16 @@
     },
     "TPEX_VOLUME": {
       "requests": 20,
-      "success": 19,
-      "request_error": 1,
+      "success": 20,
+      "request_error": 0,
       "json_error": 0,
       "empty": 0,
-      "schema_error": 19,
+      "schema_error": 20,
       "records": 0,
       "dates_with_records": 0,
-      "last_error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out.",
-      "status": "request_error",
-      "request_success_rate": 0.95
+      "last_error": null,
+      "status": "schema_error",
+      "request_success_rate": 1.0
     },
     "TPEX_DAYTRADE": {
       "requests": 20,
@@ -154610,83 +154610,6 @@
         "volume": true,
         "day_trade": false,
         "valid": true
-      }
-    },
-    "6674": {
-      "symbol": "6674",
-      "full_symbol": "6674.TW",
-      "name": "CBN",
-      "market": "TWSE",
-      "type": "STOCK",
-      "instrument_type": "STOCK",
-      "status": "active",
-      "listed_date": "2018/11/28",
-      "latest_trade_date": "2026-12-30",
-      "institutional": {
-        "date": "2026-12-30",
-        "foreign_net": null,
-        "trust_net": null,
-        "dealer_net": null,
-        "total_net": null,
-        "5d": {
-          "trading_days": 4,
-          "dates": [
-            "2026-12-22",
-            "2026-12-21",
-            "2026-12-18",
-            "2026-12-17",
-            "2026-12-16"
-          ],
-          "foreign_net": null,
-          "trust_net": null,
-          "dealer_net": null,
-          "total_net": null
-        },
-        "20d": {
-          "trading_days": 12,
-          "dates": [
-            "2026-12-22",
-            "2026-12-21",
-            "2026-12-18",
-            "2026-12-17",
-            "2026-12-16",
-            "2026-12-15",
-            "2026-12-14",
-            "2026-12-11",
-            "2026-12-10",
-            "2026-12-09",
-            "2026-12-08",
-            "2026-12-07",
-            "2026-12-04",
-            "2026-12-03",
-            "2026-12-02"
-          ],
-          "foreign_net": null,
-          "trust_net": null,
-          "dealer_net": null,
-          "total_net": null
-        }
-      },
-      "margin": {
-        "date": "2026-12-30",
-        "margin_balance": null,
-        "short_balance": null,
-        "offset_volume": null
-      },
-      "trading": {
-        "date": "2026-12-30",
-        "volume": null,
-        "day_trade_rate": null,
-        "day_trade_volume": null
-      },
-      "data_quality": {
-        "current_institutional": false,
-        "institutional_5d": false,
-        "institutional_20d": false,
-        "margin": false,
-        "volume": false,
-        "day_trade": false,
-        "valid": false
       }
     },
     "6679": {

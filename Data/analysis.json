@@ -1,6 +1,6 @@
 {
   "schema_version": "V3.4",
-  "generated_at": "2026-12-30 10:39:30",
+  "generated_at": "2026-12-30 12:36:44",
   "source": {
     "universe": "Data/universe.json",
     "prices": "Data/prices/",
@@ -68,7 +68,7 @@
   "data_pipeline": {
     "price_shards": {
       "shard_count": 10,
-      "stock_count": 2343,
+      "stock_count": 2342,
       "shards": [
         {
           "file": "prices_001.json",
@@ -117,13 +117,13 @@
         },
         {
           "file": "prices_010.json",
-          "stocks_detected": 95,
-          "stocks_loaded": 95
+          "stocks_detected": 94,
+          "stocks_loaded": 94
         }
       ]
     },
-    "price_index_count": 2343,
-    "universe_price_matched": 2343,
+    "price_index_count": 2342,
+    "universe_price_matched": 2342,
     "price_missing": 2,
     "missing_price_symbols": [
       "00427A",
@@ -131,23 +131,23 @@
     ]
   },
   "statistics": {
-    "universe": 2345,
-    "price_index": 2343,
-    "price_loaded": 2343,
+    "universe": 2344,
+    "price_index": 2342,
+    "price_loaded": 2342,
     "price_missing": 2,
-    "universe_price_matched": 2343,
-    "complete": 2297,
+    "universe_price_matched": 2342,
+    "complete": 2296,
     "partial": 46,
     "insufficient": 2,
     "short_term_candidates": 3,
     "dca_buy": 1255,
-    "dca_observe": 680,
+    "dca_observe": 679,
     "dca_pause": 388,
     "core_total": 5,
     "core_score_distribution": {
       "0": 990,
       "1": 431,
-      "2": 672,
+      "2": 671,
       "3": 224,
       "4": 25,
       "5": 3
@@ -156,13 +156,13 @@
       "偏多": 0,
       "分歧": 0,
       "偏空": 0,
-      "資料不足": 2345
+      "資料不足": 2344
     },
     "entry_timing_distribution": {
       "buy_now": 0,
       "wait_pullback": 0,
       "observe": 3,
-      "not_qualified": 2340,
+      "not_qualified": 2339,
       "insufficient": 2
     },
     "entry_buy_now": 0,
@@ -2000,7 +2000,6 @@
     "6667",
     "6670",
     "6671",
-    "6674",
     "6692",
     "6703",
     "6712",
@@ -318237,173 +318236,6 @@
           "message": "無持倉成本資料"
         },
         "risk_flags": [],
-        "main_force_1d": null,
-        "main_force_5d": null,
-        "main_force_10d": null,
-        "main_force_20d": null,
-        "ten_day_used": true
-      },
-      "chip": {
-        "institutional_1d": null,
-        "institutional_5d": null,
-        "institutional_10d": null,
-        "institutional_20d": null,
-        "day_trading_volume": null,
-        "day_trading_rate": null,
-        "day_trading_available": false,
-        "positive_count": 0,
-        "negative_count": 0,
-        "direction": "資料不足",
-        "medium_direction": "資料不足",
-        "ten_day_direction": "資料不足",
-        "ten_day_used": true,
-        "analysis_basis": [
-          "1D",
-          "5D",
-          "10D",
-          "20D"
-        ],
-        "medium_analysis_basis": [
-          "5D",
-          "10D",
-          "20D"
-        ]
-      },
-      "entry_timing": {
-        "schema": "ENTRY-TIMING-2.0",
-        "status": "not_qualified",
-        "current": {
-          "status": "observe",
-          "preferred": "observe",
-          "message": "目前未達強勢股條件"
-        },
-        "backtest": null
-      }
-    },
-    "6674": {
-      "symbol": "6674",
-      "name": "CBN",
-      "market": "TWSE",
-      "status": "complete",
-      "latest_date": "2026-12-22",
-      "history_count": 234,
-      "metrics": {
-        "price": 18.4,
-        "ma5": 18.42,
-        "ma20": 18.39,
-        "ma60": 18.35,
-        "price_above_ma20": true,
-        "ma20_up": true,
-        "price_above_ma20_and_ma20_up": true,
-        "ma20_ratio": 1.0005,
-        "bias20_pct": 0.05,
-        "change1_pct": -0.27,
-        "change5_pct": 0.0,
-        "change20_pct": 0.27,
-        "high60": 18.45,
-        "low60": 18.25,
-        "position60_pct": 75.0,
-        "low60_ratio": 1.0082,
-        "volume": 11000.0,
-        "volume5_previous_avg": 63331.4,
-        "volume_ratio_vs_previous_5": 0.1737,
-        "volume_signal": "明顯量縮"
-      },
-      "short_term": {
-        "qualified": false,
-        "score": 2,
-        "core_score": 2,
-        "core_total": 5,
-        "core_pass_ratio": 0.4,
-        "conditions": {
-          "macd_golden_cross": false,
-          "kd_golden_cross": false,
-          "rsi_above_50": true,
-          "volume_ratio_gt_1_5": false,
-          "price_above_ma20_and_ma20_up": true
-        },
-        "technical_strength": "偏弱",
-        "operation": "觀察",
-        "direction": "中性",
-        "rsi": 54.93,
-        "macd": {
-          "macd": 0.0382,
-          "signal": 0.0463,
-          "histogram": -0.0081,
-          "golden_cross": false,
-          "status": "complete"
-        },
-        "kd": {
-          "k": 53.12,
-          "d": 60.64,
-          "golden_cross": false,
-          "status": "complete"
-        },
-        "volume_ratio": 0.1737,
-        "chip": {
-          "institutional_1d": null,
-          "institutional_5d": null,
-          "institutional_10d": null,
-          "institutional_20d": null,
-          "day_trading_volume": null,
-          "day_trading_rate": null,
-          "day_trading_available": false,
-          "positive_count": 0,
-          "negative_count": 0,
-          "direction": "資料不足",
-          "medium_direction": "資料不足",
-          "ten_day_direction": "資料不足",
-          "ten_day_used": true,
-          "analysis_basis": [
-            "1D",
-            "5D",
-            "10D",
-            "20D"
-          ],
-          "medium_analysis_basis": [
-            "5D",
-            "10D",
-            "20D"
-          ]
-        },
-        "chip_is_core_condition": false,
-        "ten_day_chip_used": true,
-        "history_requirement": {
-          "minimum": 60,
-          "actual": 234,
-          "passed": true
-        },
-        "qualification_blocked": false,
-        "qualification_block_reason": null
-      },
-      "dca": {
-        "action": "高檔觀察",
-        "level": 1,
-        "ma20_ratio": 1.0005,
-        "low60_ratio": 1.0082,
-        "bias20_pct": 0.05,
-        "position60_pct": 75.0,
-        "change1_pct": -0.27,
-        "change5_pct": 0.0,
-        "change20_pct": 0.27,
-        "volume_ratio": 0.1737,
-        "volume_signal": "明顯量縮",
-        "chip_direction": "資料不足",
-        "medium_chip_direction": "資料不足",
-        "chip_adjustment": "neutral",
-        "rebalance_signal": "高檔",
-        "extreme_discount": false,
-        "loss_warning": {
-          "available": false,
-          "cost": null,
-          "loss_pct": null,
-          "warning": false,
-          "message": "無持倉成本資料"
-        },
-        "risk_flags": [
-          "60日高檔",
-          "成交量明顯萎縮"
-        ],
         "main_force_1d": null,
         "main_force_5d": null,
         "main_force_10d": null,

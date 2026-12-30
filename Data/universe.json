@@ -1,11 +1,11 @@
 {
   "version": "UNIVERSE-BUILD",
-  "generated_at": "2026-12-30T17:48:47.907521+08:00",
-  "universe_count": 2345,
-  "stock_count": 1967,
+  "generated_at": "2026-12-30T19:26:14.423593+08:00",
+  "universe_count": 2344,
+  "stock_count": 1966,
   "etf_count": 378,
   "market_count": {
-    "TWSE": 1320,
+    "TWSE": 1319,
     "TPEX": 1025
   },
   "source": {
@@ -34460,24 +34460,6 @@
       "category": "STOCK",
       "industry": "Electronic Parts/Components",
       "isin": "KYG9353A1040",
-      "official_type": "Stocks",
-      "official_market": "TWSE LISTED",
-      "remarks": "",
-      "source": "TWSE_ISIN_MASTER"
-    },
-    "6674": {
-      "symbol": "6674",
-      "full_symbol": "6674.TW",
-      "name": "CBN",
-      "market": "TWSE",
-      "type": "STOCK",
-      "instrument_type": "STOCK",
-      "status": "active",
-      "listed_date": "2018/11/28",
-      "cfi_code": "ESVUFR",
-      "category": "STOCK",
-      "industry": "Communications and Internet",
-      "isin": "TW0006674005",
       "official_type": "Stocks",
       "official_market": "TWSE LISTED",
       "remarks": "",
