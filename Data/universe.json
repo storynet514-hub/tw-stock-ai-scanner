@@ -1,6 +1,6 @@
 {
   "version": "UNIVERSE-BUILD",
-  "generated_at": "2026-12-31T15:59:42.434951+08:00",
+  "generated_at": "2026-12-31T19:43:42.265041+08:00",
   "universe_count": 2344,
   "stock_count": 1966,
   "etf_count": 378,
@@ -22539,7 +22539,7 @@
       "type": "STOCK",
       "instrument_type": "STOCK",
       "status": "active",
-      "listed_date": "2026/12/21",
+      "listed_date": "2016/08/31",
       "cfi_code": "ESVUFR",
       "category": "STOCK",
       "industry": "Green Energy and Environmental Services",

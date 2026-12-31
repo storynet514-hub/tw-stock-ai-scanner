@@ -1,7 +1,7 @@
 {
   "schema_version": "weekly-ma20-scan-v1.0",
   "scan_date": "2026-12-31",
-  "generated_at": "2026-12-31T09:53:36.585959+00:00",
+  "generated_at": "2026-12-31T13:09:02.665166+00:00",
   "market_scope": [
     "TWSE",
     "TPEX"
@@ -11,11 +11,11 @@
   "partial_week_policy": "Monday-Thursday current week excluded; Friday current week included",
   "price_source": "Data/prices/manifest.json",
   "universe_count": 1966,
-  "passed_count": 439,
+  "passed_count": 440,
   "excluded_counts": {
     "below_or_equal_weekly_ma20": 1447,
     "not_traded_on_scan_date": 49,
-    "insufficient_weekly_history": 31
+    "insufficient_weekly_history": 30
   },
   "candidates": [
     {
@@ -4478,6 +4478,18 @@
       "close": 389.5,
       "weekly_ma20": 384.025,
       "distance_pct": 1.43,
+      "weekly_bars": 20,
+      "ma_start_date": "2026-08-14",
+      "last_completed_week_date": "2026-12-24"
+    },
+    {
+      "symbol": "3708",
+      "name": "SWANCOR",
+      "market": "TWSE",
+      "close_date": "2026-12-31",
+      "close": 95.0,
+      "weekly_ma20": 93.67,
+      "distance_pct": 1.42,
       "weekly_bars": 20,
       "ma_start_date": "2026-08-14",
       "last_completed_week_date": "2026-12-24"
