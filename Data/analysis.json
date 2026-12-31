@@ -1,6 +1,6 @@
 {
   "schema_version": "V3.4",
-  "generated_at": "2026-12-31 15:36:39",
+  "generated_at": "2026-12-31 17:30:10",
   "source": {
     "universe": "Data/universe.json",
     "prices": "Data/prices/",
@@ -351441,29 +351441,29 @@
       "name": "MINSON",
       "market": "TPEX",
       "status": "complete",
-      "latest_date": "2026-12-29",
-      "history_count": 182,
+      "latest_date": "2026-12-30",
+      "history_count": 191,
       "metrics": {
         "price": 74.5,
-        "ma5": 73.58,
-        "ma20": 72.58,
-        "ma60": 72.73,
+        "ma5": 73.9,
+        "ma20": 72.53,
+        "ma60": 72.66,
         "price_above_ma20": true,
         "ma20_up": true,
         "price_above_ma20_and_ma20_up": true,
-        "ma20_ratio": 1.0265,
-        "bias20_pct": 2.65,
+        "ma20_ratio": 1.0271,
+        "bias20_pct": 2.71,
         "change1_pct": 0.0,
-        "change5_pct": 2.34,
-        "change20_pct": 2.34,
+        "change5_pct": 2.19,
+        "change20_pct": 1.64,
         "high60": 74.5,
         "low60": 70.3,
         "position60_pct": 100.0,
         "low60_ratio": 1.0597,
-        "volume": 2000.0,
-        "volume5_previous_avg": 2800.0,
-        "volume_ratio_vs_previous_5": 0.7143,
-        "volume_signal": "量縮"
+        "volume": 0.0,
+        "volume5_previous_avg": 2600.0,
+        "volume_ratio_vs_previous_5": 0.0,
+        "volume_signal": "明顯量縮"
       },
       "short_term": {
         "qualified": false,
@@ -351481,21 +351481,21 @@
         "technical_strength": "偏弱",
         "operation": "觀察",
         "direction": "中性",
-        "rsi": 65.01,
+        "rsi": 68.72,
         "macd": {
-          "macd": 0.3458,
-          "signal": 0.0601,
-          "histogram": 0.2857,
+          "macd": 0.4653,
+          "signal": 0.1455,
+          "histogram": 0.3198,
           "golden_cross": false,
           "status": "complete"
         },
         "kd": {
-          "k": 90.73,
-          "d": 79.89,
+          "k": 95.52,
+          "d": 88.8,
           "golden_cross": false,
           "status": "complete"
         },
-        "volume_ratio": 0.7143,
+        "volume_ratio": 0.0,
         "chip": {
           "institutional_1d": null,
           "institutional_5d": null,
@@ -351526,7 +351526,7 @@
         "ten_day_chip_used": true,
         "history_requirement": {
           "minimum": 60,
-          "actual": 182,
+          "actual": 191,
           "passed": true
         },
         "qualification_blocked": false,
@@ -351535,15 +351535,15 @@
       "dca": {
         "action": "高檔觀察",
         "level": 0,
-        "ma20_ratio": 1.0265,
+        "ma20_ratio": 1.0271,
         "low60_ratio": 1.0597,
-        "bias20_pct": 2.65,
+        "bias20_pct": 2.71,
         "position60_pct": 100.0,
         "change1_pct": 0.0,
-        "change5_pct": 2.34,
-        "change20_pct": 2.34,
-        "volume_ratio": 0.7143,
-        "volume_signal": "量縮",
+        "change5_pct": 2.19,
+        "change20_pct": 1.64,
+        "volume_ratio": 0.0,
+        "volume_signal": "明顯量縮",
         "chip_direction": "資料不足",
         "medium_chip_direction": "資料不足",
         "chip_adjustment": "neutral",
@@ -351557,7 +351557,8 @@
           "message": "無持倉成本資料"
         },
         "risk_flags": [
-          "60日高檔"
+          "60日高檔",
+          "成交量明顯萎縮"
         ],
         "main_force_1d": null,
         "main_force_5d": null,
